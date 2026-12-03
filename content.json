@@ -896,9 +896,9 @@
    "slug": "vehicles",
    "category": "Vehicles",
    "title": "ROB RUN cars and helicopter: free rentals, owning, upgrades and trunks",
-   "seoTitle": "ROB RUN Cars & Helicopter: How to Get, Own & Upgrade",
+   "seoTitle": "ROB RUN Cars: Can Your Car Be Stolen? Owning, Upgrades & Helicopter",
    "description": "How vehicles work in ROB RUN: the free rental car, what you need to buy and keep your own car, vehicle modules, how to get a helicopter, and whether cars can be stolen.",
-   "answer": "If you have no active vehicle, rent a car for free at the nearest Parking Terminal. To buy your own car you need a land plot with a house or garage, where its key goes into your key locker; upgrade it with modules. A helicopter can only be bought with a base in the central district, or found in loot.",
+   "answer": "If you have no active vehicle, rent a car for free at the nearest Parking Terminal. To buy your own car you need a land plot with a house or garage, where its key goes into your key locker; upgrade it with modules. A helicopter can only be bought with a base in the central district, or found in loot. Other players can't drive off with your own car unless they take your whole base in a total raid, but anyone can lockpick its trunk.",
    "sections": [
     {
      "heading": "The free rental car",
@@ -932,11 +932,14 @@
      "bullets": []
     },
     {
-     "heading": "Can someone steal my car?",
+     "heading": "Can someone steal my car — and can you steal cars?",
      "paragraphs": [
       "Per the developer's pre-launch FAQ: only by taking your whole house with it. A total base raid — which needs an ultra-rare, loot-only item — lets the raider seize everything on the property, including parked vehicles. Separately, any player can lockpick your trunk anywhere in the city, so don't treat a trunk as storage. See our raids guide."
      ],
-     "bullets": []
+     "bullets": [
+      "Stealing cars yourself: Kefir's Nov 13 FAQ gives one official example — a jammer is needed to steal the Buletti from the Grand Hotel. Since launch, the Buletti can no longer carry shipments.",
+      "Trunks: a lockpick from the Black Market opens other players' vehicle trunks, including cop cars."
+     ]
     },
     {
      "heading": "Cars in heists and chases",
@@ -966,7 +969,7 @@
     "cops-police"
    ],
    "published": "2026-11-30",
-   "modified": "2026-11-30"
+   "modified": "2026-12-03"
   },
   {
    "slug": "settlements-clans",
