@@ -259,6 +259,46 @@
    "id": "news-global-map",
    "title": "ROB RUN: Global Map (Sep 24, 2026)",
    "url": "https://store.steampowered.com/news/app/4262460/view/1844751498222037"
+  },
+  {
+   "id": "news-update-dec1",
+   "title": "ROB RUN: Update (Dec 1, 2026)",
+   "url": "https://store.steampowered.com/news/app/4262460/view/1850460853003599"
+  },
+  {
+   "id": "hs-server-choice",
+   "title": "Which server should you choose and how to get access? — ROB RUN Help Center",
+   "url": "https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1396-which-server-should-you-choose-and-how-to-get-access/"
+  },
+  {
+   "id": "hs-streamer",
+   "title": "What is Streamer Mode? — ROB RUN Help Center",
+   "url": "https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1389-what-is-streamer-mode-1796109360/"
+  },
+  {
+   "id": "hs-community-rules",
+   "title": "What are the community rules? — ROB RUN Help Center",
+   "url": "https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1374-what-are-the-community-rules/"
+  },
+  {
+   "id": "hs-bug-report",
+   "title": "Where do I report bugs? — ROB RUN Help Center",
+   "url": "https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1378-where-do-i-report-bugs/"
+  },
+  {
+   "id": "hs-notoriety",
+   "title": "What is the Notoriety level? — ROB RUN Help Center",
+   "url": "https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1350-what-is-the-notoriety-level/"
+  },
+  {
+   "id": "ms-tpm",
+   "title": "Enable TPM 2.0 on your PC — Microsoft Support",
+   "url": "https://support.microsoft.com/en-us/windows/enable-tpm-2-0-on-your-pc-1fd5a332-360d-4f46-a1e7-ae6b0c90645c"
+  },
+  {
+   "id": "ms-secure-boot",
+   "title": "Windows 11 and Secure Boot — Microsoft Support",
+   "url": "https://support.microsoft.com/en-us/windows/windows-11-and-secure-boot-a8ff1202-c0d9-42f5-940f-843abef64fad"
   }
  ],
  "guides": [
@@ -350,7 +390,7 @@
    "title": "ROB RUN servers: regions, new server times and how to change server",
    "seoTitle": "ROB RUN Servers: Regions, Schedule & How to Change Server",
    "category": "Wipes & servers",
-   "description": "ROB RUN runs EU and East US servers with fresh servers opening daily. How to switch server or join a friend, what the new restricted servers are, and where to check if servers are down.",
+   "description": "ROB RUN runs EU and East US servers with fresh servers opening daily. How to switch server or join a friend, the new Veterans server requirements, and where to check if servers are down.",
    "answer": "ROB RUN currently has two regions, EU and East US. At least one fresh server opens per day in each region — EU at 5 PM UTC, East US at 8 PM ET — with extra servers opening automatically when needed. To change server or join a friend, open the global map, choose Prison, click \"Surrender to Feds\", then switch server from inside the prison.",
    "sections": [
     {
@@ -381,6 +421,7 @@
      "heading": "Recent server changes",
      "paragraphs": [],
      "bullets": [
+      "Dec 1 update: city matchmaking now pairs servers even closer in wipe age, plus connection improvements.",
       "Nov 17 patch: progress and Battle Pass points now carry over if you change regions.",
       "Nov 20 patch: friends who are online are shown in the server list, so you can see where they are playing.",
       "Nov 13 FAQ: the developer acknowledged that switching servers is inconvenient (you have to surrender and go back to prison) and said it plans to make server selection simpler.",
@@ -388,9 +429,10 @@
      ]
     },
     {
-     "heading": "Restricted servers (anti-cheat)",
+     "heading": "Restricted servers: First-timers, Veterans, Repeat Offenders",
      "paragraphs": [
-      "On November 23 Kefir said it had blocked more than 200,000 accounts and announced separate servers with stricter entry requirements. Depending on the server, access will require either a minimum amount of jail time or a certain total of in-game purchases, and players there will be matchmade separately from standard servers, including in Looty Bay. Hardware bans are also being explored."
+      "Since the December 1 update the Server window offers First-timers (anyone), Veterans and Repeat Offenders (still in development). Veterans needs at least 500 years of jail time or at least $17.99 in total purchases, plus TPM 2.0 and Secure Boot on your PC — see our Veterans server guide. Players there are matchmade separately from standard servers, including in Looty Bay.",
+      "Kefir announced these servers on November 23 after blocking more than 200,000 accounts, and is also working on hardware bans."
      ],
      "bullets": []
     },
@@ -416,15 +458,18 @@
     "news-patch-nov20",
     "news-faq-nov13",
     "news-anticheat-nov23",
-    "hs-contact"
+    "hs-contact",
+    "news-update-dec1",
+    "hs-server-choice"
    ],
    "related": [
+    "veterans-server-tpm-secure-boot",
     "wipe",
     "error-codes",
     "jail-time"
    ],
    "published": "2026-11-29",
-   "modified": "2026-11-29"
+   "modified": "2026-12-03"
   },
   {
    "slug": "jail-time",
@@ -432,7 +477,7 @@
    "seoTitle": "ROB RUN Jail Time Explained: Limits, Unlocks & Wipes",
    "category": "Progression",
    "description": "Jail time is ROB RUN's long-term progression: your wealth turns into jail time at each wipe and it carries over. What the November 17 daily and overall limits change, and what jail time gives you.",
-   "answer": "Jail time is the progression that survives wipes. At each Federal Raid your plots, base, weapons and cash are converted into jail time and authority — the more wealth you hold, the longer the sentence. Since the November 17 patch there are daily and overall limits on jail time. It unlocks certain goods, and it is planned as an entry requirement for some anti-cheat servers.",
+   "answer": "Jail time is the progression that survives wipes. At each Federal Raid your plots, base, weapons and cash are converted into jail time and authority — the more wealth you hold, the longer the sentence. Since the November 17 patch there are daily and overall limits on jail time. It unlocks certain goods, and since December 1 it is one route into the restricted Veterans server (at least 500 years).",
    "sections": [
     {
      "heading": "Where jail time comes from",
@@ -454,7 +499,7 @@
      "bullets": [
       "Unlocking goods: in the Shipments tab (press H, or the side menu in the desert, Lenny's Motel or Looty Bay), some items require your base to be in a settlement of a certain level, or require racking up jail time.",
       "Voice chat: since November 17, players who don't own a land plot or haven't accumulated any jail time can't use voice chat in the Prison or at Lenny's Motel.",
-      "Restricted servers: Kefir's November 23 anti-cheat plan says some servers will require a minimum amount of jail time to enter."
+      "Restricted servers: since the December 1 update the Veterans server requires at least 500 years of jail time (or $17.99 in purchases) — see our Veterans server guide."
      ]
     },
     {
@@ -472,7 +517,7 @@
      "bullets": [
       "Because wealth at the wipe becomes jail time, keeping laundered money safe until the end of the cycle is the straightforward way to build it.",
       "With daily and overall limits in place, a single huge cycle no longer converts without limit — steady cycles matter.",
-      "If you want access to the planned restricted servers without spending money, jail time is the free route the developer named."
+      "If you want into the Veterans server without spending money, jail time is the free route: you need at least 500 years (the paid alternative is $17.99 in purchases), plus TPM 2.0 and Secure Boot."
      ]
     }
    ],
@@ -483,7 +528,9 @@
     "hs-goods",
     "news-anticheat-nov23",
     "hs-surrender",
-    "hs-bribe"
+    "hs-bribe",
+    "news-update-dec1",
+    "hs-server-choice"
    ],
    "related": [
     "wipe",
@@ -491,7 +538,7 @@
     "servers"
    ],
    "published": "2026-11-29",
-   "modified": "2026-11-29"
+   "modified": "2026-12-03"
   },
   {
    "slug": "money-bank-laundering",
@@ -602,7 +649,8 @@
       "Install fuses in your Security System: hacking it takes attackers much more time and resources.",
       "Defence modules alert your allies when an attack starts.",
       "There is no offline raid protection; the developer's answer is to invest in fortification.",
-      "You can move your entire base and its contents at any time — useful to dodge hostile neighbours or join friends."
+      "You can move your entire base and its contents at any time — useful to dodge hostile neighbours or join friends.",
+      "Dec 1 update: a red fuse variant with enhanced protection was added. It can only be found as loot, with a low drop chance."
      ]
     },
     {
@@ -636,7 +684,8 @@
     "news-base",
     "hs-lockpick",
     "hs-rent-plot",
-    "hs-goods"
+    "hs-goods",
+    "news-update-dec1"
    ],
    "related": [
     "money-bank-laundering",
@@ -644,7 +693,7 @@
     "jail-time"
    ],
    "published": "2026-11-29",
-   "modified": "2026-11-29"
+   "modified": "2026-12-03"
   },
   {
    "slug": "error-codes",
@@ -1128,7 +1177,7 @@
       "Kefir's help center says no: B-Coins can only buy cosmetic items and do not affect stats, balance or game progression. The pre-launch FAQ said the same. Cosmetics survive the weekly wipe."
      ],
      "bullets": [
-      "Kefir's Nov 23 anti-cheat post says some upcoming restricted servers will require a minimum jail time or a certain total of in-game purchases to enter. That is access to a separate server, not a gameplay boost — see our servers guide.",
+      "Since the December 1 update the restricted Veterans server needs either 500 years of jail time or $17.99 in total purchases (plus TPM 2.0 and Secure Boot). That buys access to a separate server, not a gameplay boost — see our Veterans server guide.",
       "Since Nov 17, progress and Battle Pass points carry over if you change regions."
      ]
     },
@@ -1156,7 +1205,9 @@
     "hs-updates",
     "news-anticheat-nov23",
     "news-patch-nov17",
-    "hs-wipe"
+    "hs-wipe",
+    "news-update-dec1",
+    "hs-server-choice"
    ],
    "related": [
     "error-codes",
@@ -1164,7 +1215,347 @@
     "wipe"
    ],
    "published": "2026-11-30",
-   "modified": "2026-11-30"
+   "modified": "2026-12-03"
+  },
+  {
+   "slug": "veterans-server-tpm-secure-boot",
+   "category": "Wipes & servers",
+   "title": "ROB RUN Veterans server: 500 years of jail time or $17.99, plus TPM 2.0 and Secure Boot",
+   "seoTitle": "ROB RUN Veterans Server: Requirements, TPM 2.0 & Secure Boot",
+   "description": "Who can join ROB RUN's Veterans server (500 years of jail time or $17.99 in purchases), why it needs TPM 2.0 and Secure Boot, and how to check and turn both on in Windows.",
+   "answer": "Since the December 1, 2026 update, the Server window offers First-timers (open to everyone), Veterans and — later — Repeat Offenders. To join Veterans you need at least 500 years of jail time or at least $17.99 in total in-game purchases, and your PC must have TPM 2.0 and Secure Boot enabled. Players on these restricted servers never meet players from standard servers.",
+   "sections": [
+    {
+     "heading": "The three server types",
+     "paragraphs": [
+      "When you open the Server window, Kefir's help center lists three options:"
+     ],
+     "bullets": [
+      "First-timers — open to any player.",
+      "Veterans — at least 500 years of jail time, or at least $17.99 in total in-game purchases, and TPM 2.0 plus Secure Boot enabled on your PC.",
+      "Repeat Offenders — in development, not available yet."
+     ]
+    },
+    {
+     "heading": "Why these servers exist",
+     "paragraphs": [
+      "On November 23 Kefir said it had blocked more than 200,000 accounts, but that in a free-to-play game banned cheaters can simply make a new account. Hardware bans take longer to build, so separate servers with stricter entry rules came first.",
+      "The December 1 update launched them \"by popular demand\" to keep out mass-created accounts. Anti-cheat and its updates are the same on every server type, and players on restricted servers don't cross paths with players on standard servers, including in the city. Kefir says it may adjust the entry requirements depending on how things go."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "Free route or paid route",
+     "paragraphs": [
+      "The free route is jail time. You build it up at each weekly wipe, when your wealth is converted into a sentence; since November 17 there are daily and overall limits on how fast it grows. Our jail time guide explains how it works. Kefir hasn't published how long 500 years usually takes, so we won't guess.",
+      "The paid route is $17.99 in total purchases. B-Coins only buy cosmetics and don't change stats or progression, so spending gets you into the server, not an advantage inside it."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "Check TPM 2.0 and Secure Boot first",
+     "paragraphs": [
+      "Microsoft's own ways to check TPM:"
+     ],
+     "bullets": [
+      "Press Windows key + R, type tpm.msc and press OK. If it says a compatible TPM cannot be found, your PC may have a TPM that is turned off. If the specification version is lower than 2.0, it doesn't meet the requirement.",
+      "Or open Windows Security → Device security. No \"Security processor\" section usually means the TPM is disabled.",
+      "Secure Boot needs the PC to start in UEFI mode, not \"Legacy\" BIOS (also called CSM). Microsoft says most modern PCs support it, but firmware settings can make it look unavailable."
+     ]
+    },
+    {
+     "heading": "Turn them on in your PC's firmware (UEFI)",
+     "paragraphs": [
+      "Both settings live in the firmware, not in Windows. Microsoft's route in:"
+     ],
+     "bullets": [
+      "Settings → System → Recovery → Advanced startup → Restart now.",
+      "Then Troubleshoot → Advanced options → UEFI Firmware Settings → Restart.",
+      "The TPM switch may be called Security Device, Security Device Support, TPM State, AMD fTPM switch, AMD PSP fTPM, Intel PTT or Intel Platform Trust Technology — usually under Advanced, Security or Trusted Computing.",
+      "For Secure Boot, set the boot mode to UEFI (or make UEFI the first option if both are offered), then enable Secure Boot.",
+      "Our suggestion: menus differ by maker, so check your PC or motherboard maker's support page before you change the boot mode. Microsoft gives the same advice."
+     ]
+    },
+    {
+     "heading": "Still can't join?",
+     "paragraphs": [
+      "Requirements can change after each update — check the latest patch notes. If you meet them and still can't get in, contact Kefir support with your UID. If you get an Easy Anti-Cheat code instead, see our error code guide."
+     ],
+     "bullets": []
+    }
+   ],
+   "sourceIds": [
+    "hs-server-choice",
+    "news-update-dec1",
+    "news-anticheat-nov23",
+    "hs-wipe",
+    "news-patch-nov17",
+    "hs-p2w",
+    "ms-tpm",
+    "ms-secure-boot",
+    "hs-contact",
+    "hs-uid"
+   ],
+   "related": [
+    "servers",
+    "jail-time",
+    "anti-cheat-bans"
+   ],
+   "published": "2026-12-03",
+   "modified": "2026-12-03"
+  },
+  {
+   "slug": "patch-notes",
+   "category": "Updates",
+   "title": "ROB RUN patch notes: every update since launch, newest first",
+   "seoTitle": "ROB RUN Patch Notes & Updates (Latest: Dec 1, 2026)",
+   "description": "Plain-English summary of every ROB RUN update since the Nov 4, 2026 Early Access launch: the Dec 1 restricted servers and red fuse, the Nov 23 anti-cheat plan, Nov 20 friend list and Nov 17 jail time limits.",
+   "answer": "The latest ROB RUN update arrived on December 1, 2026: more anti-cheat work (hardware bans are being tested), new restricted servers that need 500 years of jail time or $17.99 in purchases plus TPM 2.0 and Secure Boot, matchmaking closer by wipe age, a rare red fuse, and OBS/Streamlabs support for Streamer Mode.",
+   "sections": [
+    {
+     "heading": "December 1, 2026 — Update",
+     "paragraphs": [],
+     "bullets": [
+      "Anti-cheat: several technical changes; Kefir calls anti-cheat, including hardware bans, its top priority.",
+      "New restricted servers. Entry needs at least 500 years of jail time or at least $17.99 in purchases, plus TPM 2.0 and Secure Boot — see our Veterans server guide.",
+      "Fixed several issues that sometimes stopped player reports from being sent.",
+      "City matchmaking now pairs servers that are even closer in wipe age. Any item can still turn up in the first minutes of a match, including rare weapons, vehicles and settlement titles.",
+      "New red fuse with stronger protection. Loot only, low drop chance — see our raids guide for how fuses work.",
+      "Streamer Mode hides more settlement data and has experimental OBS Studio and Streamlabs Desktop integration — see our streamer mode guide.",
+      "Connection improvements, visual and audio fixes, localization changes."
+     ]
+    },
+    {
+     "heading": "November 23 — Anti-cheat measures and servers",
+     "paragraphs": [],
+     "bullets": [
+      "A new ban wave; more than 200,000 accounts blocked so far.",
+      "Some upcoming in-game mechanics delayed so anti-cheat can come first.",
+      "Talks with the Easy Anti-Cheat team, in-house detection tools and a bigger in-house anti-cheat team.",
+      "Hardware bans under consideration; restricted servers announced as the faster first step."
+     ]
+    },
+    {
+     "heading": "November 20 — Patch notes",
+     "paragraphs": [],
+     "bullets": [
+      "More cheat-detection methods.",
+      "Online friends now show in the server list, so you can see where they play.",
+      "The game checks for a free cop spot before the equipment screen opens.",
+      "Easier customization and more sets, including single skins.",
+      "Settlement owners' nicknames are hidden after they leave the server.",
+      "A warning before buying contraband if you have no home location.",
+      "Localization fixes and better network performance."
+     ]
+    },
+    {
+     "heading": "November 17 — Patch notes",
+     "paragraphs": [],
+     "bullets": [
+      "Daily and overall limits on jail time — see our jail time guide.",
+      "Progress and Battle Pass points now carry over when you change region.",
+      "No voice chat in the Prison or Lenny's Motel for players with no land plot and no jail time yet.",
+      "Eviction Rights temporarily removed from barter.",
+      "Report button on the death screen made more visible; profanity filter for character names.",
+      "Shipments added to Lenny's context menu; option to invert the mouse Y-axis; better connection stability."
+     ]
+    },
+    {
+     "heading": "November 4 — Launch-day changes and server schedule",
+     "paragraphs": [],
+     "bullets": [
+      "Cops: longer respawn time that grows with each death in a row; cops can buy police badges (the choice depends on their district) and get far fewer from loot and salary; on a fresh server patrol cops only have pistols.",
+      "Economy: Tier 1 settlements and land rentals cost documents instead of cash; much bigger profits from base businesses; more cash in dumpsters; shipments pay more to dismantle and sell but drop less and take longer.",
+      "Weapons: cheaper basic pistol and more starter weapon spawns. Some Tier 2 and Tier 3 items cost more.",
+      "Items: the Buletti can no longer carry shipments; the Fabergé Egg cracks faster but a glass cutter needs more tablets; the laundering desk holds much more cash; bigger stacks for decoders, gold bars and more.",
+      "Servers: EU and East US, with at least one fresh server per day — EU at 5 PM UTC, East US at 8 PM ET."
+     ]
+    },
+    {
+     "heading": "Where new patches appear first",
+     "paragraphs": [
+      "Kefir posts patch notes on the ROB RUN Steam news page, its Discord and X. We update this page after each official post; if something here conflicts with a newer patch note, the patch note wins."
+     ],
+     "bullets": []
+    }
+   ],
+   "sourceIds": [
+    "news-update-dec1",
+    "news-anticheat-nov23",
+    "news-patch-nov20",
+    "news-patch-nov17",
+    "news-server-schedule",
+    "hs-updates",
+    "hs-contact"
+   ],
+   "related": [
+    "veterans-server-tpm-secure-boot",
+    "servers",
+    "jail-time"
+   ],
+   "published": "2026-12-03",
+   "modified": "2026-12-03"
+  },
+  {
+   "slug": "streamer-mode",
+   "category": "Settings",
+   "title": "ROB RUN Streamer Mode: what it hides and how to connect OBS or Streamlabs",
+   "seoTitle": "ROB RUN Streamer Mode: Settings, OBS & Streamlabs Setup",
+   "description": "How to turn on ROB RUN Streamer Mode, exactly what it hides (UID, server, settlements, base markers) and what it doesn't, and how to set up the OBS Studio and Streamlabs integration added on Dec 1.",
+   "answer": "Turn it on in Settings → Social → Streamer Mode. It replaces your UID, server identifiers and settlement names with \"Hidden\", removes your home, group and tax-point markers from the global map, and masks property and sales records. Since December 1 it can also switch on a cover source in OBS Studio or Streamlabs Desktop automatically when a sensitive screen opens.",
+   "sections": [
+    {
+     "heading": "Why it matters",
+     "paragraphs": [
+      "Viewers who can work out your server or base location can come and raid you. Kefir's ban policy treats stream sniping — using another player's broadcast to gain an advantage — as a bannable offence, but hiding the information is still the safer bet."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "What Streamer Mode hides",
+     "paragraphs": [
+      "Even without OBS or Streamlabs connected, Streamer Mode:"
+     ],
+     "bullets": [
+      "Replaces your UID, server identifiers and settlement names with \"Hidden\" in windows and notifications.",
+      "Removes markers for your home, your group members' homes and locations, and tax collection points from the global map.",
+      "Masks property and Sales Center records opened from the quick access panel.",
+      "Opens the global map fully zoomed out instead of centred on your base.",
+      "Turns off vehicle radio for you and hides its button."
+     ]
+    },
+    {
+     "heading": "What it does not hide",
+     "paragraphs": [],
+     "bullets": [
+      "Server names in the server selection list stay visible.",
+      "The \"Copy Server ID\" button in settings still copies the real ID, including the region — don't paste it in chat on stream."
+     ]
+    },
+    {
+     "heading": "Connect OBS Studio",
+     "paragraphs": [
+      "Kefir's help center gives these steps:"
+     ],
+     "bullets": [
+      "In OBS, open the WebSocket server settings (Kefir's guide labels the menu Service → WebSocket Server Settings).",
+      "Under Plugin Settings, tick \"Enable WebSocket server\".",
+      "Click \"Show connection details\" — that window has everything the game asks for.",
+      "In ROB RUN: Settings → Social → Streamer Mode → enable it, set Provider to OBS, then fill in IP address, Port, Secret (the password) and Source — the exact name of the OBS source that should cover the game image.",
+      "Any source can do the covering, such as a blur. Kefir mentions the OBS Composite Blur plugin as one option."
+     ]
+    },
+    {
+     "heading": "Connect Streamlabs Desktop",
+     "paragraphs": [],
+     "bullets": [
+      "Open settings with the gear icon in the top-right corner.",
+      "Go to Mobile → Third Party Connections and turn on \"Allow third party connections\".",
+      "In the game, set Provider to Streamlabs and fill in the details; the API Token is the secret key."
+     ]
+    },
+    {
+     "heading": "If the connection drops",
+     "paragraphs": [
+      "When the integration is on, viewers see your cover source on sensitive screens while you still see the game normally. If the connection drops or a scene switch goes wrong, the game's built-in privacy protection turns on automatically. To switch the integration off, set Provider to None. Kefir calls the integration experimental, so check the patch notes for changes."
+     ],
+     "bullets": []
+    }
+   ],
+   "sourceIds": [
+    "hs-streamer",
+    "news-update-dec1",
+    "hs-ban-policy"
+   ],
+   "related": [
+    "anti-cheat-bans",
+    "settlements-clans",
+    "patch-notes"
+   ],
+   "published": "2026-12-03",
+   "modified": "2026-12-03"
+  },
+  {
+   "slug": "anti-cheat-bans",
+   "category": "Account & safety",
+   "title": "ROB RUN cheaters and bans: Easy Anti-Cheat, hardware bans, reporting and appeals",
+   "seoTitle": "ROB RUN Cheaters, Bans & Hardware Bans: What Kefir Is Doing",
+   "description": "What Kefir is doing about cheaters in ROB RUN (200,000+ accounts blocked, hardware bans, restricted servers), what gets you banned and for how long, how to report a cheater and how to appeal.",
+   "answer": "Using cheats in ROB RUN gets you a permanent ban under Easy Anti-Cheat. Kefir had blocked more than 200,000 accounts by November 23, is working on hardware bans, and on December 1 opened restricted servers that need jail time or purchases plus TPM 2.0 and Secure Boot. Report cheaters with the Report button on the death screen; appeal a ban of your own through Kefir support.",
+   "sections": [
+    {
+     "heading": "What Kefir has done so far",
+     "paragraphs": [],
+     "bullets": [
+      "Nov 17: the Report button on the death screen was made more visible.",
+      "Nov 20: more cheat-detection methods added.",
+      "Nov 23: more than 200,000 accounts blocked; some new mechanics delayed to put anti-cheat first; talks with the Easy Anti-Cheat team, in-house detection tools and a bigger anti-cheat team; hardware bans being explored.",
+      "Dec 1: more technical anti-cheat changes, hardware bans still being tested, restricted servers launched (see our Veterans server guide) and fixes for reports that sometimes failed to send."
+     ]
+    },
+    {
+     "heading": "How to report a cheater",
+     "paragraphs": [
+      "Use the Report button on the death screen. Since the December 1 update, reports that sometimes failed to send should go through. For bugs, Kefir asks you to contact support, describe what you were doing and attach a screenshot or video."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "What gets you banned",
+     "paragraphs": [
+      "From Kefir's community rules and ban policy, among other things:"
+     ],
+     "bullets": [
+      "Cheats, bots, scripts, macros or other unauthorized tools — and bypassing the anti-cheat.",
+      "Exploiting bugs or glitches for an advantage, or manipulating mechanics for unintended rewards.",
+      "Real-money trading: selling items, in-game currency or accounts, or paid in-game services.",
+      "Stream sniping.",
+      "Smurfing, or using extra accounts to get around a ban.",
+      "Harassment, spam and doxxing, or abusing support with false reports or abusive language."
+     ]
+    },
+    {
+     "heading": "How long a ban lasts and what happens to your progress",
+     "paragraphs": [
+      "Kefir's ban policy allows bans from 24 hours to 5 years depending on severity; Easy Anti-Cheat says using cheats means a permanent ban. Bans take effect immediately, without warning, and the remaining time is shown on the main screen.",
+      "Your character and progress are not reset during a ban. But if the ban overlaps a Federal Raid, your inventory, cash and property reset like everyone else's — see our wipe guide. Purchases don't protect you from a ban, and a ban isn't grounds for a refund of items already credited."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "Appealing a ban",
+     "paragraphs": [
+      "Send an appeal to Kefir support (robrun.support@kefircyprus.com) and include your UID. Kefir may review the decision but says it doesn't have to explain the reasons or how detection works."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "An Easy Anti-Cheat error is not a ban",
+     "paragraphs": [
+      "If the game shows an EAC error, Kefir asks you to send support a screenshot and your UID. Codes E-0501 and E-0502 usually mean the anti-cheat isn't running or is blocked — see our error code guide."
+     ],
+     "bullets": []
+    }
+   ],
+   "sourceIds": [
+    "hs-eac",
+    "hs-ban-policy",
+    "hs-community-rules",
+    "hs-bug-report",
+    "news-anticheat-nov23",
+    "news-update-dec1",
+    "news-patch-nov17",
+    "news-patch-nov20",
+    "hs-contact",
+    "hs-uid"
+   ],
+   "related": [
+    "veterans-server-tpm-secure-boot",
+    "error-codes",
+    "wipe"
+   ],
+   "published": "2026-12-03",
+   "modified": "2026-12-03"
   }
  ]
 }
