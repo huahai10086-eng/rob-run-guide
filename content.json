@@ -299,6 +299,26 @@
    "id": "ms-secure-boot",
    "title": "Windows 11 and Secure Boot — Microsoft Support",
    "url": "https://support.microsoft.com/en-us/windows/windows-11-and-secure-boot-a8ff1202-c0d9-42f5-940f-843abef64fad"
+  },
+  {
+   "id": "hs-err-anticheat",
+   "title": "Error code guide: Anti-Cheat (E-0501 to E-0532) — ROB RUN Help Center",
+   "url": "https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1401-anti-cheat/"
+  },
+  {
+   "id": "hs-err-network",
+   "title": "Error code guide: Network and data — ROB RUN Help Center",
+   "url": "https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1398-network-and-data/"
+  },
+  {
+   "id": "hs-err-account",
+   "title": "Error code guide: Account and authorization — ROB RUN Help Center",
+   "url": "https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1400-account-and-authorization/"
+  },
+  {
+   "id": "news-update-dec4",
+   "title": "Update (Dec 4, 2026)",
+   "url": "https://store.steampowered.com/news/app/4262460/view/1851095567578528"
   }
  ],
  "guides": [
@@ -476,8 +496,8 @@
    "title": "ROB RUN jail time: how you earn it, the new limits and what it unlocks",
    "seoTitle": "ROB RUN Jail Time Explained: Limits, Unlocks & Wipes",
    "category": "Progression",
-   "description": "Jail time is ROB RUN's long-term progression: your wealth turns into jail time at each wipe and it carries over. What the November 17 daily and overall limits change, and what jail time gives you.",
-   "answer": "Jail time is the progression that survives wipes. At each Federal Raid your plots, base, weapons and cash are converted into jail time and authority — the more wealth you hold, the longer the sentence. Since the November 17 patch there are daily and overall limits on jail time. It unlocks certain goods, and since December 1 it is one route into the restricted Veterans server (at least 500 years).",
+   "description": "Jail time is ROB RUN's long-term progression: your wealth turns into jail time at each wipe and it carries over. The 40-year daily limit, the December 4 per-server cap, and what jail time gives you.",
+   "answer": "Jail time is the progression that survives wipes. At each Federal Raid your plots, base, weapons and cash are converted into jail time and authority — the more wealth you hold, the longer the sentence. There is a daily limit of 40 years, and since December 4 a 40-year cap per server. It unlocks certain goods, and since December 1 it is one route into the restricted Veterans server (at least 500 years).",
    "sections": [
     {
      "heading": "Where jail time comes from",
@@ -487,9 +507,9 @@
      "bullets": []
     },
     {
-     "heading": "The November 17 limits",
+     "heading": "The limits: 40 years a day, 40 years per server",
      "paragraphs": [
-      "The November 17 patch notes say the developer \"introduced the day and general limits for Jail Time\". The exact numbers were not published in that post, so be cautious with calculators or formulas that predate the change or do not cite a source."
+      "The November 17 patch notes \"introduced the day and general limits for Jail Time\" without numbers. The December 4 update filled them in: the daily limit is 40 years, and jail time accumulated for progression on a single server is now capped at 40 years in total. Our jail time limit guide explains what that means for the 500-year Veterans requirement."
      ],
      "bullets": []
     },
@@ -530,15 +550,16 @@
     "hs-surrender",
     "hs-bribe",
     "news-update-dec1",
-    "hs-server-choice"
+    "hs-server-choice",
+    "news-update-dec4"
    ],
    "related": [
+    "jail-time-limit",
     "wipe",
-    "money-bank-laundering",
-    "servers"
+    "money-bank-laundering"
    ],
    "published": "2026-11-29",
-   "modified": "2026-12-03"
+   "modified": "2026-12-07"
   },
   {
    "slug": "money-bank-laundering",
@@ -698,7 +719,7 @@
   {
    "slug": "error-codes",
    "title": "ROB RUN error codes and fixes: E-0102, E-0503, il2cpp, red screen and more",
-   "seoTitle": "ROB RUN Error Codes & Fixes (E-0101 to E-0904)",
+   "seoTitle": "ROB RUN Error Codes & Fixes (E-0101 to E-0904, incl. TPM)",
    "category": "Troubleshooting",
    "description": "Every ROB RUN error code Kefir has documented, what it means and the official fix — plus the red screen, \"Failed to load il2cpp\", FPS drops when moving the mouse, crashes and voice chat.",
    "answer": "Most ROB RUN errors are connection, Steam login, file or anti-cheat problems. Start with the basics Kefir recommends: check your connection, restart Steam and the game, launch from your Steam library and verify game files (Properties → Installed Files). Find your exact code below for the specific fix.",
@@ -740,6 +761,8 @@
      "bullets": [
       "E-0501 / E-0502 — Easy Anti-Cheat not running, corrupted or blocked. Launch only through Steam, stop your antivirus, verify files and restart your PC.",
       "E-0503 — EAC security violation. Verify files and relaunch; also try switching between Wi-Fi and wired Ethernet.",
+      "E-0510 to E-0514 — Secure Boot and boot-log checks (mostly on the Veterans server). Full steps in our Secure Boot errors guide.",
+      "E-0520 to E-0532 — TPM certificate and TPM connection checks. Full steps in our TPM errors guide.",
       "E-0601 — keyboard and mouse not detected, common with Remote Desktop or cloud streaming. Connect a physical keyboard and mouse before launching.",
       "E-0904 — unexpected internal error. Restart; if it keeps happening, send the error text to support.",
       "For any other EAC error, Kefir asks for a screenshot and your UID."
@@ -805,15 +828,18 @@
     "news-patch-nov17",
     "hs-sysreq",
     "hs-contact",
-    "hs-uid"
+    "hs-uid",
+    "hs-err-anticheat",
+    "hs-err-network",
+    "hs-err-account"
    ],
    "related": [
-    "servers",
-    "wipe",
-    "money-bank-laundering"
+    "secure-boot-errors",
+    "tpm-errors",
+    "servers"
    ],
    "published": "2026-11-29",
-   "modified": "2026-11-29"
+   "modified": "2026-12-07"
   },
   {
    "slug": "cops-police",
@@ -1037,6 +1063,13 @@
       "Plots, settlements and bases are all wiped each cycle. Kefir frames the race as who holds Shadow Governor when the wipe hits. Details in our wipe guide."
      ],
      "bullets": []
+    },
+    {
+     "heading": "Who can see a settlement owner's name",
+     "paragraphs": [
+      "Since the December 4 update, a settlement owner's nickname is hidden from everyone except the owner, their party and clan members (the November 20 patch had already hidden it after the owner leaves the settlement)."
+     ],
+     "bullets": []
     }
    ],
    "sourceIds": [
@@ -1051,7 +1084,8 @@
     "news-faq-nov13",
     "news-server-schedule",
     "news-patch-nov17",
-    "news-patch-nov20"
+    "news-patch-nov20",
+    "news-update-dec4"
    ],
    "related": [
     "wipe",
@@ -1059,7 +1093,7 @@
     "base-raids-decoders"
    ],
    "published": "2026-11-30",
-   "modified": "2026-11-30"
+   "modified": "2026-12-07"
   },
   {
    "slug": "beginner-guide",
@@ -1226,7 +1260,7 @@
    "title": "ROB RUN Veterans server: 500 years of jail time or $17.99, plus TPM 2.0 and Secure Boot",
    "seoTitle": "ROB RUN Veterans Server: Requirements, TPM 2.0 & Secure Boot",
    "description": "Who can join ROB RUN's Veterans server (500 years of jail time or $17.99 in purchases), why it needs TPM 2.0 and Secure Boot, and how to check and turn both on in Windows.",
-   "answer": "Since the December 1, 2026 update, the Server window offers First-timers (open to everyone), Veterans and — later — Repeat Offenders. To join Veterans you need at least 500 years of jail time or at least $17.99 in total in-game purchases, and your PC must have TPM 2.0 and Secure Boot enabled. Players on these restricted servers never meet players from standard servers.",
+   "answer": "Since the December 1, 2026 update, the Server window offers First-timers (open to everyone), Veterans and — later — Repeat Offenders. To join Veterans you need at least 500 years of jail time (gained at up to 40 years a day) or at least $17.99 in total in-game purchases, and your PC must have TPM 2.0 and Secure Boot enabled. Players on these restricted servers never meet players from standard servers.",
    "sections": [
     {
      "heading": "The three server types",
@@ -1285,6 +1319,13 @@
       "Requirements can change after each update — check the latest patch notes. If you meet them and still can't get in, contact Kefir support with your UID. If you get an Easy Anti-Cheat code instead, see our error code guide."
      ],
      "bullets": []
+    },
+    {
+     "heading": "Got an error code?",
+     "paragraphs": [
+      "Since December 4 the game shows extended prompts when it detects TPM 2.0 or Secure Boot problems as you enter. Kefir has published fixes for each code: E-0510 to E-0514 are covered in our Secure Boot errors guide, E-0520 to E-0532 in our TPM errors guide."
+     ],
+     "bullets": []
     }
    ],
    "sourceIds": [
@@ -1297,24 +1338,40 @@
     "ms-tpm",
     "ms-secure-boot",
     "hs-contact",
-    "hs-uid"
+    "hs-uid",
+    "news-update-dec4",
+    "hs-err-anticheat"
    ],
    "related": [
-    "servers",
-    "jail-time",
-    "anti-cheat-bans"
+    "secure-boot-errors",
+    "tpm-errors",
+    "jail-time-limit"
    ],
    "published": "2026-12-03",
-   "modified": "2026-12-03"
+   "modified": "2026-12-07"
   },
   {
    "slug": "patch-notes",
    "category": "Updates",
    "title": "ROB RUN patch notes: every update since launch, newest first",
-   "seoTitle": "ROB RUN Patch Notes & Updates (Latest: Dec 1, 2026)",
-   "description": "Plain-English summary of every ROB RUN update since the Nov 4, 2026 Early Access launch: the Dec 1 restricted servers and red fuse, the Nov 23 anti-cheat plan, Nov 20 friend list and Nov 17 jail time limits.",
-   "answer": "The latest ROB RUN update arrived on December 1, 2026: more anti-cheat work (hardware bans are being tested), new restricted servers that need 500 years of jail time or $17.99 in purchases plus TPM 2.0 and Secure Boot, matchmaking closer by wipe age, a rare red fuse, and OBS/Streamlabs support for Streamer Mode.",
+   "seoTitle": "ROB RUN Patch Notes & Updates (Latest: Dec 4, 2026)",
+   "description": "Plain-English summary of every ROB RUN update since the Nov 4, 2026 Early Access launch: the Dec 4 jail time cap, Dec 1 restricted servers and red fuse, the Nov 23 anti-cheat plan, Nov 20 friend list and Nov 17 jail time limits.",
+   "answer": "The latest ROB RUN update arrived on December 4, 2026: jail time for progression on a single server is now capped at 40 years (the 40-year daily limit stays), the game explains TPM 2.0 and Secure Boot errors when you enter restricted servers, settlement owners' names are hidden from outsiders and hiding players can't use voice chat. The bigger December 1 update opened the Veterans server and added the red fuse.",
    "sections": [
+    {
+     "heading": "December 4, 2026 — Update",
+     "paragraphs": [
+      "Kefir says anti-cheat work is delaying the next big update, so smaller updates come first. This one:"
+     ],
+     "bullets": [
+      "Jail time gained for progression on a single server is capped at 40 years in total; the daily limit of 40 years stays — see our jail time limit guide.",
+      "Extended prompts when entering the restricted servers if the game detects TPM 2.0 or Secure Boot errors — see our Secure Boot and TPM error guides.",
+      "Settlement owner's nickname hidden from everyone except the owner, their party and clan members.",
+      "No voice chat while hiding, for example inside a wardrobe or a dumpster.",
+      "Vehicle–character collisions adjusted; Mesh Fence on a land plot fixed.",
+      "Anti-cheat and connection improvements; minimum image quality setting raised; visual fixes and localization updates."
+     ]
+    },
     {
      "heading": "December 1, 2026 — Update",
      "paragraphs": [],
@@ -1383,6 +1440,7 @@
     }
    ],
    "sourceIds": [
+    "news-update-dec4",
     "news-update-dec1",
     "news-anticheat-nov23",
     "news-patch-nov20",
@@ -1392,12 +1450,12 @@
     "hs-contact"
    ],
    "related": [
+    "jail-time-limit",
     "veterans-server-tpm-secure-boot",
-    "servers",
-    "jail-time"
+    "servers"
    ],
    "published": "2026-12-03",
-   "modified": "2026-12-03"
+   "modified": "2026-12-07"
   },
   {
    "slug": "streamer-mode",
@@ -1559,6 +1617,224 @@
    ],
    "published": "2026-12-03",
    "modified": "2026-12-03"
+  },
+  {
+   "slug": "secure-boot-errors",
+   "category": "Troubleshooting",
+   "title": "ROB RUN Secure Boot errors E-0510 to E-0514: what they mean and Kefir's fixes",
+   "seoTitle": "ROB RUN Secure Boot Error E-0511, E-0512, E-0513 Fix",
+   "description": "Kefir's official fixes for ROB RUN's Easy Anti-Cheat boot errors: E-0510, E-0511 (Secure Boot not on), E-0512 (Measured Boot log), E-0513 and E-0514 (non-standard boot keys).",
+   "answer": "E-0510 to E-0514 mean Easy Anti-Cheat could not confirm your PC booted securely — which matters because the Veterans server requires Secure Boot. E-0511: Secure Boot isn't on (switch to UEFI, disable CSM, enable Secure Boot with default keys). E-0512: the Measured Boot log is missing (use Restart, not Shut down, and turn off Fast Startup). E-0513/E-0514: a boot component uses a non-standard key (reset Secure Boot keys to factory defaults).",
+   "sections": [
+    {
+     "heading": "Which code do you have?",
+     "paragraphs": [
+      "Kefir's help center lists five boot-related Easy Anti-Cheat codes:"
+     ],
+     "bullets": [
+      "E-0510 — EAC failed to verify the system boot process. Try the E-0511 steps, then E-0512. If it persists, copy the error text and send it to support.",
+      "E-0511 — EAC could not verify that Secure Boot is enabled.",
+      "E-0512 — EAC could not verify the system boot log (Measured Boot).",
+      "E-0513 — Secure Boot is on, but a boot component is signed with a non-standard key.",
+      "E-0514 — Secure Boot is on, but a boot component was authorized manually."
+     ]
+    },
+    {
+     "heading": "Why you see these now",
+     "paragraphs": [
+      "Since the December 1 update the Veterans server requires TPM 2.0 and Secure Boot, and Kefir's December 4 update added extended prompts when the game detects TPM 2.0 or Secure Boot errors on entering those servers. The First-timers server has no such requirement. See our Veterans server guide for the entry rules."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "Fix E-0511: Secure Boot not enabled",
+     "paragraphs": [
+      "Kefir's steps, in order:"
+     ],
+     "bullets": [
+      "Check the current state: press Win+R, run msinfo32. \"BIOS Mode\" should read UEFI and \"Secure Boot State\" should read On.",
+      "If BIOS Mode says Legacy, the system disk must use GPT. In Disk Management, right-click the disk → Properties → Volumes and check \"Partition style\". If it's MBR, convert it with Microsoft's mbr2gpt tool — back up your data first.",
+      "In your BIOS/UEFI settings, disable CSM (Compatibility Support Module) and enable UEFI boot mode.",
+      "Enable Secure Boot and set the keys to their defaults (look for \"Standard\", \"Install Default Secure Boot Keys\" or similar).",
+      "Save, boot into Windows and check msinfo32 again. Setting names differ between motherboard makers, so check your board's manual."
+     ]
+    },
+    {
+     "heading": "Fix E-0512: Measured Boot log",
+     "paragraphs": [],
+     "bullets": [
+      "Restart from Start → Restart rather than Shut down: with Fast Startup on, Windows doesn't regenerate the boot log.",
+      "Turn off Fast Startup: Control Panel → Power Options → Choose what the power buttons do → Change settings that are currently unavailable → untick \"Turn on fast startup\".",
+      "Turn off hibernation: run Command Prompt as administrator and enter powercfg /h off.",
+      "Make sure C:\\Windows\\Logs\\MeasuredBoot is not empty, and tell cleaning tools such as CCleaner not to delete it.",
+      "If you see \"Quote not found\", check that tpm.msc says \"The TPM is ready for use\" and update your BIOS — see our TPM errors guide.",
+      "Always restart after a BIOS or driver update."
+     ]
+    },
+    {
+     "heading": "Fix E-0513 and E-0514: non-standard boot keys",
+     "paragraphs": [
+      "Reset the Secure Boot keys to factory defaults in BIOS/UEFI (\"Restore Factory Keys\", \"Install Default Secure Boot Keys\" or similar), and remove third-party bootloaders or programs that install their own UEFI drivers. Kefir warns that resetting the keys may stop a second operating system such as Linux from booting. If the certificate name in the error contains \"Microsoft\" (for example CN=Microsoft UEFI CA 2023), send the error text to support instead."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "Before you change BIOS settings",
+     "paragraphs": [
+      "Our suggestion, not Kefir's: note your current BIOS settings first, and only convert a disk to GPT after a backup — it's the one step here that can cost you data. If you don't need the Veterans server, you can keep playing on First-timers without any of these changes."
+     ],
+     "bullets": []
+    }
+   ],
+   "sourceIds": [
+    "hs-err-anticheat",
+    "hs-server-choice",
+    "news-update-dec1",
+    "news-update-dec4",
+    "ms-secure-boot"
+   ],
+   "related": [
+    "tpm-errors",
+    "veterans-server-tpm-secure-boot",
+    "error-codes"
+   ],
+   "published": "2026-12-07",
+   "modified": "2026-12-07"
+  },
+  {
+   "slug": "tpm-errors",
+   "category": "Troubleshooting",
+   "title": "ROB RUN TPM errors E-0520 to E-0532: EK certificate, fTPM and \"unable to communicate with TPM\"",
+   "seoTitle": "ROB RUN TPM Error E-0522, E-0531 Fix (EK Certificate, fTPM)",
+   "description": "Kefir's official fixes for ROB RUN's TPM errors: E-0520 to E-0524 (TPM certificate and EK certificate checks) and E-0530 to E-0532 (TPM not reachable or disabled in BIOS).",
+   "answer": "E-0520 to E-0524 mean Easy Anti-Cheat couldn't verify your TPM's certificate: update your BIOS (fixes many AMD fTPM and Intel PTT cases), stay online so Windows can fetch the EK certificate, don't play in a virtual machine and repair EAC. E-0530 to E-0532 mean EAC can't talk to the TPM at all: turn on fTPM/PTT in BIOS, update BIOS and chipset drivers, and make sure TPM Base Services is running.",
+   "sections": [
+    {
+     "heading": "Certificate errors: E-0520 to E-0524",
+     "paragraphs": [],
+     "bullets": [
+      "E-0520 — EAC failed to verify the TPM certificate. Follow the E-0522 steps; if it persists, send the error text to support.",
+      "E-0521 — EAC couldn't verify the TPM is authentic. Update the motherboard BIOS (newer versions fix AMD fTPM and Intel PTT firmware), don't run the game in a virtual machine, then follow E-0522.",
+      "E-0522 — failed to verify the EK certificate (steps below).",
+      "E-0523 — missing EkCert. Same steps as E-0522.",
+      "E-0524 — failed to load the player's TPM certificate. Repair EAC (run EasyAntiCheat_EOS_Setup.exe from the game folder and choose Repair); if that fails, follow E-0522."
+     ]
+    },
+    {
+     "heading": "Fix E-0522: EK certificate",
+     "paragraphs": [
+      "Kefir's steps:"
+     ],
+     "bullets": [
+      "Update your motherboard BIOS — for AMD fTPM and Intel PTT this often solves it.",
+      "Check your internet connection: Windows downloads the Endorsement Key (EK) certificate from the TPM maker.",
+      "Run PowerShell as administrator and execute Get-TpmEndorsementKeyInfo. If ManufacturerCertificates and AdditionalCertificates are both empty, the certificate is missing — check again after a BIOS update and a reboot while online.",
+      "Don't play in a virtual machine: an emulated TPM has no manufacturer certificate.",
+      "Repair EAC with EasyAntiCheat_EOS_Setup.exe → Repair.",
+      "Last resort: clear the TPM (Win+R → tpm.msc → Clear TPM). Before you do, suspend BitLocker (Control Panel → BitLocker Drive Encryption → Suspend protection) and make sure you have the recovery key, or you can lose access to the drive. Your Windows Hello PIN will also be reset."
+     ]
+    },
+    {
+     "heading": "Connection errors: E-0530 to E-0532",
+     "paragraphs": [
+      "E-0530 means EAC failed to communicate with the TPM (try the E-0531 steps, then contact support). E-0532 means it failed to create a TPM challenge (restart, check tpm.msc, then follow E-0531). For E-0531, \"unable to communicate with tpm\":"
+     ],
+     "bullets": [
+      "Press Win+R and run tpm.msc. It should say \"The TPM is ready for use\". If it says no compatible TPM can be found, the TPM is turned off in BIOS.",
+      "Turn it on in BIOS/UEFI — it may be called AMD fTPM, Intel PTT, Security Device Support or TPM Device.",
+      "Update BIOS and chipset drivers from your motherboard maker's site.",
+      "Press Win+R, run services.msc and make sure \"TPM Base Services\" (TBS) is running.",
+      "Restart your PC."
+     ]
+    },
+    {
+     "heading": "Does my PC have TPM 2.0 at all?",
+     "paragraphs": [
+      "Microsoft's check: in tpm.msc, the specification version must be 2.0; anything lower doesn't meet the Veterans server requirement. Our Veterans server guide covers that check and Secure Boot in more detail. If your PC can't do TPM 2.0, the First-timers server still works."
+     ],
+     "bullets": []
+    }
+   ],
+   "sourceIds": [
+    "hs-err-anticheat",
+    "hs-server-choice",
+    "news-update-dec4",
+    "ms-tpm"
+   ],
+   "related": [
+    "secure-boot-errors",
+    "veterans-server-tpm-secure-boot",
+    "error-codes"
+   ],
+   "published": "2026-12-07",
+   "modified": "2026-12-07"
+  },
+  {
+   "slug": "jail-time-limit",
+   "category": "Progression",
+   "title": "ROB RUN jail time limit: 40 years a day, and 40 years per server since December 4",
+   "seoTitle": "ROB RUN Jail Time Limit: 40 Years per Day & per Server",
+   "description": "The ROB RUN jail time limits Kefir has published: a daily limit of 40 years and, since the December 4 update, a 40-year cap on jail time gained for progression on a single server. What that means for the 500-year Veterans requirement.",
+   "answer": "Kefir's December 4 update says the daily jail time limit is 40 years, and it newly caps the jail time you can accumulate for progression on a single server at 40 years in total. Limits were first introduced on November 17 without numbers. The Veterans server needs at least 500 years (or $17.99 in purchases), so jail time alone is a long route.",
+   "sections": [
+    {
+     "heading": "What Kefir has said, in order",
+     "paragraphs": [],
+     "bullets": [
+      "Nov 17 patch notes: \"introduced the day and general limits for Jail Time\" — no numbers given.",
+      "Dec 1 update: restricted Veterans server opens; entry needs at least 500 years of jail time or at least $17.99 in purchases, plus TPM 2.0 and Secure Boot.",
+      "Dec 4 update: \"Limited jail time+ accumulation for progression on a single server to 40 years in total. The daily limit of 40 years remains.\""
+     ]
+    },
+    {
+     "heading": "What the two limits mean",
+     "paragraphs": [
+      "Daily limit: you can't gain more than 40 years of jail time in one day.",
+      "Per-server limit: the jail time you build up for progression on any single server now tops out at 40 years in total. Kefir's post doesn't say whether this resets at the weekly wipe or how it interacts with server changes, so we're not filling that gap with guesses — we'll update this page when Kefir explains it."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "How far is 500 years?",
+     "paragraphs": [
+      "Our arithmetic, not an official figure: at the daily maximum of 40 years, 500 years takes at least 13 days of maxing out — and the per-server cap means you'd also need to keep moving progression across servers. Kefir hasn't published how long it usually takes, and it says it may adjust the Veterans requirements. The paid route ($17.99 in total purchases) only buys entry; B-Coins buy cosmetics, not stats."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "Where jail time comes from",
+     "paragraphs": [
+      "At each Federal Raid (the weekly wipe) your plots, base, weapons and cash convert into jail time and authority, and jail time carries over between cycles. Our jail time guide covers what it unlocks; our wipe guide covers the reset itself."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "Other changes in the December 4 update",
+     "paragraphs": [],
+     "bullets": [
+      "Extended prompts when entering the restricted servers if the game detects TPM 2.0 or Secure Boot errors — see our Secure Boot and TPM error guides.",
+      "A settlement owner's nickname is now hidden from everyone except the owner, their party and clan members.",
+      "No voice chat while hiding (for example in a wardrobe or a dumpster).",
+      "Vehicle–character collisions adjusted; Mesh Fence on land plots fixed; anti-cheat and connection improvements; higher minimum image quality setting.",
+      "Kefir says anti-cheat work is slowing the next big update, so smaller updates like this one will come first."
+     ]
+    }
+   ],
+   "sourceIds": [
+    "news-update-dec4",
+    "news-patch-nov17",
+    "news-update-dec1",
+    "hs-server-choice",
+    "hs-wipe",
+    "hs-p2w"
+   ],
+   "related": [
+    "jail-time",
+    "veterans-server-tpm-secure-boot",
+    "patch-notes"
+   ],
+   "published": "2026-12-07",
+   "modified": "2026-12-07"
   }
  ]
 }

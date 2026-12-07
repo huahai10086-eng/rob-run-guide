@@ -61,7 +61,8 @@ def build():
         (gmap['base-raids-decoders'], 'How do decoders and base raids work?'), (gmap['error-codes'], 'What does my error code mean?'), (gmap['cops-police'], 'How do I become a cop?'),
         (gmap['vehicles'], 'How do I get my own car or a helicopter?'), (gmap['settlements-clans'], 'How do settlements and clans work?'), (gmap['platforms-pay-to-win'], 'Is ROB RUN on PS5 — and is it pay to win?'),
         (gmap['veterans-server-tpm-secure-boot'], 'How do I get into the Veterans server (TPM 2.0, Secure Boot)?'), (gmap['patch-notes'], 'What changed in the latest update?'),
-        (gmap['streamer-mode'], 'How do I set up Streamer Mode with OBS?'), (gmap['anti-cheat-bans'], 'How do I report a cheater or appeal a ban?')])
+        (gmap['streamer-mode'], 'How do I set up Streamer Mode with OBS?'), (gmap['anti-cheat-bans'], 'How do I report a cheater or appeal a ban?'),
+        (gmap['jail-time-limit'], 'What is the jail time limit now?'), (gmap['secure-boot-errors'], 'How do I fix Secure Boot error E-0511 or E-0512?'), (gmap['tpm-errors'], 'How do I fix TPM error E-0522 or E-0531?')])
     home = f'''<main id="main"><section class="hero"><div class="wrap"><p class="kicker">ROB RUN · Early Access on Steam since Nov 4, 2026</p>
 <h1>ROB RUN guides that show their sources.</h1><p class="lede">Straight answers on wipes, servers, the Veterans server, jail time, money, raids, cops, cars, clans, bans and error codes — taken from Kefir's own help center and Steam announcements, with the date we checked them.</p>
 <ul class="quick">{quick}</ul></div></section>
