@@ -486,10 +486,11 @@
     "veterans-server-tpm-secure-boot",
     "wipe",
     "error-codes",
-    "jail-time"
+    "jail-time",
+    "new-server-timer"
    ],
    "published": "2026-11-29",
-   "modified": "2026-12-03"
+   "modified": "2026-12-10"
   },
   {
    "slug": "jail-time",
@@ -556,10 +557,11 @@
    "related": [
     "jail-time-limit",
     "wipe",
-    "money-bank-laundering"
+    "money-bank-laundering",
+    "jail-time-calculator"
    ],
    "published": "2026-11-29",
-   "modified": "2026-12-07"
+   "modified": "2026-12-10"
   },
   {
    "slug": "money-bank-laundering",
@@ -652,7 +654,7 @@
    "seoTitle": "ROB RUN Decoders & Base Raids: Raid and Defend Guide",
    "category": "Bases & raids",
    "description": "How base raids work in ROB RUN: using a decoder on a Security System, protecting your base with fuses and defence modules, total base wipes, trunk lockpicking and what the developer has changed.",
-   "answer": "To raid, use a decoder on a rival's Security System to gain temporary access to their building — act fast, because the owners can repair the system and lock you out. To defend, install fuses in your Security System so attackers need far more time and resources, and add defence modules that alert your allies. There is no offline raid protection.",
+   "answer": "To raid, use a decoder on a rival's Security System to gain temporary access to their building — act fast, because the owners can repair the system and lock you out. To defend, install fuses in your Security System so attackers need far more time and resources, and add defence modules that alert your allies. Kefir hasn't documented any offline raid protection.",
    "sections": [
     {
      "heading": "How a raid works",
@@ -669,7 +671,7 @@
      "bullets": [
       "Install fuses in your Security System: hacking it takes attackers much more time and resources.",
       "Defence modules alert your allies when an attack starts.",
-      "There is no offline raid protection; the developer's answer is to invest in fortification.",
+      "Kefir hasn't documented any offline raid protection; asked about it before launch, the developer's answer was to invest in fortification. More in our offline raid guide.",
       "You can move your entire base and its contents at any time — useful to dodge hostile neighbours or join friends.",
       "Dec 1 update: a red fuse variant with enhanced protection was added. It can only be found as loot, with a low drop chance."
      ]
@@ -711,10 +713,11 @@
    "related": [
     "money-bank-laundering",
     "wipe",
-    "jail-time"
+    "jail-time",
+    "offline-raids"
    ],
    "published": "2026-11-29",
-   "modified": "2026-12-03"
+   "modified": "2026-12-10"
   },
   {
    "slug": "error-codes",
@@ -968,6 +971,15 @@
      ]
     },
     {
+     "heading": "Do you keep your car? Wipes, deaths and buying one",
+     "paragraphs": [
+      "Kefir's wipe article lists what carries over from one seven-day cycle to the next: cosmetics, player name, tutorial progress, settings and accumulated jail time. Vehicles are not on that list, and the plots and bases that own a car depends on are wiped every cycle (you need a plot with a house or garage to buy a car, and its key lives in your key locker there).",
+      "Our reading, not an official rule: treat a car you buy as lasting until the next Federal Raid, not forever. Kefir hasn't published a separate statement about vehicles at the wipe; we'll update this if it does.",
+      "Kefir's \"What do I lose when I die?\" article covers your inventory and gear, not vehicles. Within a cycle, the official way someone else takes your own car is a total base raid with the ultra-rare, loot-only item, which seizes everything on the property, including parked vehicles. If you have no active vehicle, a free rental is always available at the nearest Parking Terminal. Our wipe guide has the full carry-over list."
+     ],
+     "bullets": []
+    },
+    {
      "heading": "Cars in heists and chases",
      "paragraphs": [
       "Kefir says criminal vehicles are more maneuverable than police cruisers and city ramps help lose a chase. Since launch, the Buletti can no longer transport shipments."
@@ -987,7 +999,9 @@
     "news-first-look",
     "news-faq-oct2",
     "news-faq-nov13",
-    "news-server-schedule"
+    "news-server-schedule",
+    "hs-wipe",
+    "hs-death"
    ],
    "related": [
     "settlements-clans",
@@ -995,7 +1009,7 @@
     "cops-police"
    ],
    "published": "2026-11-30",
-   "modified": "2026-12-03"
+   "modified": "2026-12-10"
   },
   {
    "slug": "settlements-clans",
@@ -1249,10 +1263,11 @@
    "related": [
     "error-codes",
     "servers",
-    "wipe"
+    "wipe",
+    "is-rob-run-made-with-ai"
    ],
    "published": "2026-11-30",
-   "modified": "2026-12-03"
+   "modified": "2026-12-10"
   },
   {
    "slug": "veterans-server-tpm-secure-boot",
@@ -1323,7 +1338,8 @@
     {
      "heading": "Got an error code?",
      "paragraphs": [
-      "Since December 4 the game shows extended prompts when it detects TPM 2.0 or Secure Boot problems as you enter. Kefir has published fixes for each code: E-0510 to E-0514 are covered in our Secure Boot errors guide, E-0520 to E-0532 in our TPM errors guide."
+      "Since December 4 the game shows extended prompts when it detects TPM 2.0 or Secure Boot problems as you enter. Kefir has published fixes for each code: E-0510 to E-0514 are covered in our Secure Boot errors guide, E-0520 to E-0532 in our TPM errors guide.",
+      "Kefir's Dec 4 patch notes describe those TPM 2.0 and Secure Boot prompts as appearing when you enter \"Seasoned servers\", a name the help center doesn't use. Our reading, not an official statement: TPM 2.0 and Secure Boot are only required on the restricted servers the Server window lists as Veterans, so \"Seasoned\" appears to mean the same servers — Kefir hasn't explained the name."
      ],
      "bullets": []
     }
@@ -1348,7 +1364,7 @@
     "jail-time-limit"
    ],
    "published": "2026-12-03",
-   "modified": "2026-12-07"
+   "modified": "2026-12-10"
   },
   {
    "slug": "patch-notes",
@@ -1831,10 +1847,431 @@
    "related": [
     "jail-time",
     "veterans-server-tpm-secure-boot",
-    "patch-notes"
+    "patch-notes",
+    "jail-time-calculator"
    ],
    "published": "2026-12-07",
-   "modified": "2026-12-07"
+   "modified": "2026-12-10"
+  },
+  {
+   "slug": "new-server-timer",
+   "title": "ROB RUN new server timer: when fresh servers open in EU and East US",
+   "seoTitle": "ROB RUN New Server Timer: Fresh Server Times, EU & East US",
+   "category": "Wipes & servers",
+   "description": "Countdown to ROB RUN's next scheduled fresh servers (EU 5 PM UTC, East US 8 PM ET daily), plus server types, why server age matters and how to switch.",
+   "answer": "Kefir's published schedule plans at least one fresh ROB RUN server per day in each of its two regions: EU at 5 PM UTC and East US at 8 PM ET. Extra servers also open automatically as needed, including outside those times. Kefir's documented way to move to another server is to surrender to the Feds and switch server from inside the prison.",
+   "sections": [
+    {
+     "heading": "Kefir's official fresh server schedule",
+     "paragraphs": [
+      "The schedule comes from Kefir's November 4, 2026 launch-day post, \"First Changes & Server Schedule\". None of the later Kefir posts or help center articles we checked, up to the December 4 update, change it."
+     ],
+     "bullets": [
+      "Regions: EU and East US. Kefir says it will add more regions when it can.",
+      "Kefir plans to open at least one fresh server per day in each region.",
+      "EU: 5 PM UTC (17:00 UTC).",
+      "East US: 8 PM ET (20:00 Eastern Time).",
+      "Additional servers open automatically as needed, including outside these times. Kefir said it will monitor server load and adjust things if necessary.",
+      "Asia, Oceania and other regions: in its November 13 FAQ Kefir said it is exploring this, but that expansion won't be possible until at least the end of 2026. No date has been announced."
+     ]
+    },
+    {
+     "heading": "What the countdown can and can't tell you",
+     "paragraphs": [
+      "The countdown above takes Kefir's two daily opening times and shows the next EU and the next East US opening in your own time zone. That is all it knows. It can't see the extra servers Kefir opens automatically as needed, it won't know if Kefir adjusts the schedule, and it doesn't confirm that a server actually opened. This page is not a live server list: we have no access to Kefir's server data.",
+      "Our arithmetic, not an official figure: the two openings in standard (winter) time."
+     ],
+     "bullets": [
+      "EU, 17:00 UTC: 17:00 in London, 18:00 in Berlin and Paris, 12:00 noon in New York.",
+      "East US, 20:00 ET: 01:00 UTC the next day, 02:00 the next day in Berlin and Paris, 17:00 in Los Angeles.",
+      "UTC doesn't move with daylight saving time; Eastern Time does. The countdown follows New York local time for the East US opening. Kefir hasn't said how its schedule handles clock changes."
+     ]
+    },
+    {
+     "heading": "Is there a ROB RUN server tracker?",
+     "paragraphs": [
+      "None of the Kefir posts or help center articles we checked mention a public server tracker or status page, and a third-party tracker would not be an official Kefir source. The official texts mention only a few server details you can see in the game:"
+     ],
+     "bullets": [
+      "The Server window, where you pick First-timers, Veterans or, later, Repeat Offenders.",
+      "Since the November 20 patch, online friends are shown in the server list, so you can see which server they are playing on.",
+      "A \"Copy Server ID\" button in Settings copies your server's identifier, including the region, and server names stay visible in the server selection list even with Streamer Mode on (both from Kefir's Streamer Mode help article).",
+      "Kefir hasn't documented whether the server list shows a server's age, next wipe time or player count.",
+      "For news, Kefir points players to its official communities, including Discord (discord.gg/robrun), X (@ROBRUNGame) and the Steam page. If you only get an error code, our error code guide lists Kefir's fixes."
+     ]
+    },
+    {
+     "heading": "Which servers you can join",
+     "paragraphs": [
+      "Kefir's help center lists three options in the Server window. The restricted servers arrived with the December 1, 2026 update."
+     ],
+     "bullets": [
+      "First-timers: open to any player.",
+      "Veterans: at least 500 years of jail time or at least $17.99 in total in-game purchases, plus TPM 2.0 and Secure Boot enabled on your PC.",
+      "Repeat Offenders: in development, not available yet.",
+      "Players on these restricted servers don't cross paths with players on standard servers, and Kefir says it may adjust the entry requirements later.",
+      "The November 4 schedule was published before these server types existed. Kefir hasn't said whether the daily fresh openings apply to Veterans servers as well. Entry requirements and PC setup are in our Veterans server guide."
+     ]
+    },
+    {
+     "heading": "Why a server's age matters",
+     "paragraphs": [
+      "ROB RUN runs on a weekly cycle. Every seven days the Federal Raid wipes all plots, bases, weapons and cash and converts them into jail time and authority; cosmetics, player name, tutorial progress, settings and accumulated jail time carry over (our wipe guide has the details). Kefir's store page sums it up: in one week you can go from a regular thug to the boss of the server's largest organization, and then start over."
+     ],
+     "bullets": [
+      "Cop gear grows with server age: when a fresh server opens, patrol cops only have pistols, and better gear unlocks as the server gets older (November 4 post).",
+      "City matchmaking: since December 1, the city matches players from servers that are even closer in wipe age. Kefir adds that any item can still be found in the city during the first minutes of a match, including rare weapons, vehicles and settlement titles.",
+      "Jail time: Kefir's December 4 update \"limited jail time+ accumulation for progression on a single server to 40 years in total\", and the daily limit of 40 years remains. Kefir hasn't explained how this interacts with changing servers; our jail time guide covers what jail time is for.",
+      "Seven days is current practice: before launch Kefir said wipe lengths could be adjusted later.",
+      "Kefir hasn't published how to see a server's age or next wipe time, or whether each server's seven-day cycle starts the moment it opens.",
+      "Our suggestion, not developer advice: if you want a full cycle to build a base or go for a settlement, a server that has only just opened is the obvious pick, but because Kefir hasn't documented when each server's cycle starts, treat this as a rule of thumb, not a guarantee."
+     ]
+    },
+    {
+     "heading": "Moving to a fresh server or joining friends",
+     "paragraphs": [
+      "The route Kefir documents for switching servers goes through the prison. The help center gives these steps for joining a friend who is on another server:"
+     ],
+     "bullets": [
+      "1. Open the global map and select the Prison location.",
+      "2. Click \"Surrender to Feds\".",
+      "3. Inside the prison, switch to your friend's server (or the server you want).",
+      "4. Resend the party invite if you are joining a friend.",
+      "In its November 13 FAQ Kefir admitted this is inconvenient and said it plans to make server selection much simpler. No date was given.",
+      "Since the November 17 patch, your progress and Battle Pass points carry over if you change regions.",
+      "Kefir hasn't documented what happens to items, cash or a base you leave behind on your old server. Before launch it said clans exist only on the player's chosen server for now, adding that this may change.",
+      "More on regions, party size and recent server changes is in our servers guide."
+     ]
+    }
+   ],
+   "sourceIds": [
+    "news-server-schedule",
+    "hs-server-choice",
+    "news-update-dec1",
+    "hs-invite-server",
+    "news-faq-nov13",
+    "hs-wipe",
+    "news-patch-nov20",
+    "news-patch-nov17",
+    "news-update-dec4",
+    "news-faq-oct2",
+    "hs-streamer",
+    "hs-contact",
+    "steam-store"
+   ],
+   "related": [
+    "servers",
+    "wipe",
+    "veterans-server-tpm-secure-boot"
+   ],
+   "published": "2026-12-10",
+   "modified": "2026-12-10"
+  },
+  {
+   "slug": "jail-time-calculator",
+   "title": "ROB RUN jail time calculator: how many days to 500 years for the Veterans server?",
+   "seoTitle": "ROB RUN Jail Time Calculator: How Long to 500 Years?",
+   "category": "Progression",
+   "description": "The fewest days to reach 500 years of ROB RUN jail time for the Veterans server at the 40-year daily limit, and what the per-server cap leaves open.",
+   "answer": "From zero, reaching the 500 years of jail time the Veterans server asks for takes at least 13 days at the 40-year daily limit Kefir confirmed on December 4 (our arithmetic: 500 ÷ 40 = 12.5, rounded up). The same update caps jail time accumulated for progression on a single server at 40 years in total, and Kefir hasn't explained how either limit plays out across wipes or server changes, so 13 days is a floor, not a forecast. The other way in is at least $17.99 in total purchases; both routes also need TPM 2.0 and Secure Boot.",
+   "sections": [
+    {
+     "heading": "How to use the calculator above",
+     "paragraphs": [
+      "Enter your jail time now, in whole years, and the jail time you expect to gain per day. The target is preset to 500 years, the Veterans jail time requirement; change it if Kefir moves the bar. The calculator then shows how many years you still need, the minimum number of days at your daily figure, and a rough date if you hit that figure every day.",
+      "Our arithmetic, not an official figure: years still needed = target minus your current total; days = years still needed divided by your daily figure, rounded up to a whole day. Any daily figure above 40 is cut to 40, the published daily limit. Nothing else is modelled: not the per-server cap, not wipe timing, not future rule changes. The result is the minimum at the daily figure you entered, not a prediction.",
+      "Our suggestion, not developer advice: Kefir doesn't publish a typical daily rate, so use your own. If you know what your total was a week ago, divide the difference by 7 for a realistic average. Enter 40 only if you want the theoretical minimum."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "Worked examples",
+     "paragraphs": [
+      "Our arithmetic, not official figures. Each line assumes you gain the same amount every single day:"
+     ],
+     "bullets": [
+      "0 years at 40 a day: 500 years to go, at least 13 days (12.5 rounded up).",
+      "0 years at 20 a day: 500 years to go, at least 25 days.",
+      "0 years at 10 a day: 500 years to go, at least 50 days.",
+      "250 years at 40 a day: 250 years to go, at least 7 days (6.25 rounded up).",
+      "460 years at 40 a day: 40 years to go, at least 1 day."
+     ]
+    },
+    {
+     "heading": "The official numbers behind it",
+     "paragraphs": [],
+     "bullets": [
+      "Nov 17, 2026 patch notes: \"Introduced the day and general limits for Jail Time.\" No numbers were given at the time.",
+      "Dec 1, 2026 update: restricted servers launch. Depending on the server, joining requires \"jail time of at least 500 years or at least $17.99 in total in-game purchases\", and TPM 2.0 and Secure Boot must be enabled. Kefir says it \"may adjust these entry requirements later depending on how things go.\"",
+      "Help center, server choice: the Veterans server currently needs at least 500 years of jail time or at least $17.99 in purchases, plus TPM 2.0 and Secure Boot enabled on your PC.",
+      "Dec 4, 2026 update: \"Limited jail time+ accumulation for progression on a single server to 40 years in total. The daily limit of 40 years remains.\""
+     ]
+    },
+    {
+     "heading": "What the calculator can't account for",
+     "paragraphs": [
+      "The per-server cap. Our reading: taken literally, the December 4 wording means no single server can add more than 40 years toward your progression. Kefir hasn't said whether that total resets at the weekly wipe or what happens when you change server, so the calculator leaves it out. If the cap does bite, your real progress will be slower than the calculator shows, not faster.",
+      "Our arithmetic, not an official figure: if each server really stops at 40 years for good, 500 years would need jail time from at least 13 different servers (500 ÷ 40, rounded up). Kefir hasn't confirmed that reading.",
+      "How the daily limit is counted. The help center describes jail time arriving when the weekly wipe converts your wealth. Kefir hasn't explained which day that conversion counts toward, or whether jail time is gained any other way during the cycle. The calculator's \"per day\" is just an average you choose.",
+      "Rule changes. Kefir may adjust the Veterans requirements, and its pre-launch FAQ says wipe lengths \"could adjust down the road\" (each cycle is currently seven days). Our suggestion: check the latest patch notes before you plan around a date."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "Where jail time comes from",
+     "paragraphs": [
+      "According to Kefir's help center, every seven days the Federal Raid wipes all plots, bases, weapons and cash and converts them into jail time and authority. Accumulated jail time carries over, along with your cosmetics, player name, tutorial progress and settings. Kefir's pre-launch FAQ puts it simply: \"the more wealth you've accrued by the time the wipe hits, the longer your prison sentence will be.\"",
+      "Kefir hasn't published a conversion rate from cash or property to years, which is why the calculator asks for your own daily figure instead of your bank balance. Our wipe guide covers what resets and when."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "What jail time and authority unlock",
+     "paragraphs": [
+      "Kefir has documented a few things jail time does, without full detail. Our jail time guide covers them:"
+     ],
+     "bullets": [
+      "Goods: in the Shipments tab, unlocking specific items requires your base to be in a settlement of a certain level, or requires racking up jail time. Kefir doesn't list which items or how many years.",
+      "Voice chat: since November 17, players who don't own a land plot or haven't accumulated any jail time can't use voice chat in the Prison or at Lenny's Motel.",
+      "Server access: at least 500 years opens the Veterans server, as long as your PC also has TPM 2.0 and Secure Boot enabled.",
+      "Authority: the help center says the wipe converts your wealth into \"jail time and authority\", and that is the only mention of authority in the official texts we check. Kefir hasn't documented what authority unlocks or how it is counted, so the calculator doesn't track it."
+     ]
+    },
+    {
+     "heading": "500 years is only one way in",
+     "paragraphs": [
+      "The alternative to 500 years is at least $17.99 in total in-game purchases. Kefir's help center answers \"Do purchases affect gameplay?\" with a no: B-Coins only buy cosmetic items and don't affect stats, balance or game progression. Our reading: the paid route gets you through the door, not ahead. Either way, TPM 2.0 and Secure Boot must be enabled: reaching 500 years won't get you in if your PC fails that check. Our Veterans server guide explains how to check both in Windows.",
+      "The Server window also lists Repeat Offenders, which is still in development. Kefir hasn't published its entry requirements, so there is nothing to calculate for it yet."
+     ],
+     "bullets": []
+    }
+   ],
+   "sourceIds": [
+    "news-update-dec4",
+    "hs-server-choice",
+    "news-update-dec1",
+    "hs-wipe",
+    "news-patch-nov17",
+    "news-faq-oct2",
+    "hs-goods",
+    "hs-p2w"
+   ],
+   "related": [
+    "jail-time-limit",
+    "jail-time",
+    "veterans-server-tpm-secure-boot"
+   ],
+   "published": "2026-12-10",
+   "modified": "2026-12-10"
+  },
+  {
+   "slug": "offline-raids",
+   "title": "Can you get offline raided in ROB RUN? Offline protection, decoders and fuses",
+   "seoTitle": "Can You Get Offline Raided in ROB RUN? Decoders & Fuses",
+   "category": "Bases & raids",
+   "description": "ROB RUN has no documented offline raid protection. What Kefir says about decoders, fuses, red fuses, raid alerts and clans, plus our checklist for logging off.",
+   "answer": "Our reading is yes: none of Kefir's official texts describe an offline raid protection mode. Asked before launch whether there is offline raid protection, Kefir answered that your primary defence is fortifying your base, and that the breach decoders raiders need aren't bought off a shelf. Our suggestion before you log off: install fuses in your Security System, set up defence modules that alert your allies, and launder your cash, because banked money is safe from theft until the next wipe.",
+   "sections": [
+    {
+     "heading": "Is there offline raid protection in ROB RUN?",
+     "paragraphs": [
+      "Not that Kefir has documented. Its pre-launch FAQ on Steam (October 2) asked \"Is there offline raid protection?\" and answered with fortification: your primary defence is investing in base fortification, and you equip security modules on your structures to hold off unwanted visitors. It did not describe any shield, timer or protected window for logged-off players, and neither the help center nor any Steam post through December 4 describes one.",
+      "Kefir's other pre-launch posts point the same way. The Global Map post (September 24) says even your own base won't keep you completely secure, because neighbours can always attempt to break in. The Base Management post (October 16) says no base is completely safe. Our advice: plan as if your base can be raided whether you are online or not."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "ROB RUN decoders: what they do and what Kefir says about getting one",
+     "paragraphs": [
+      "According to Kefir's help center, raiders get in with a decoder: you use it on a rival player's Security System to gain temporary access to their building, and the owners can repair the system and lock the raider out. That makes a raid a race. Our reading is that the repair-and-lock-out counter only helps if someone is online to use it; Kefir hasn't said whether clanmates can repair your Security System for you.",
+      "How to get a decoder: the pre-launch FAQ (October 2) says the breach decoders needed to break into someone else's base aren't bought off a shelf, so raiders have to pick their targets wisely, and the Base Management post calls breaching tools rare. Kefir hasn't published where decoders come from, how long the access lasts or a stack number. The one confirmed change came in the launch-day changes post (November 4), which increased the maximum stack size for decoders. For the attacking side in more detail, see our raids guide."
+     ],
+     "bullets": [
+      "A fence alone won't keep raiders out. Kefir's November 13 FAQ says fences weren't designed to be the ultimate protection for your territory: a fence is meant to make accessing your property harder, not block it off completely, and getting over it doesn't automatically grant access to what's inside your buildings.",
+      "In the same FAQ, Kefir said it will work on making it tougher to breach someone else's territory on foot or by car. None of the patch notes and update posts since then (November 17 and 20, December 1 and 4) announces that change, and Kefir hasn't linked it to the December 1 red fuse or to the December 4 fix for \"the issue with the Mesh Fence on a land plot\", which it didn't describe."
+     ]
+    },
+    {
+     "heading": "Fuses, the red fuse and defence modules",
+     "paragraphs": [
+      "The help center's answer on protecting a base starts with fuses: install them in your Security System, and attackers will have to spend far more time and resources trying to hack it."
+     ],
+     "bullets": [
+      "Red fuse (added December 1): a fuse variant with enhanced protection. It can only be found as loot, with a low drop chance.",
+      "Defence modules: according to the help center, they alert your allies to an ongoing attack. The Base Management post describes raid alerts for you and your allies, and fortifying with defensive modules.",
+      "Security modules: the October 2 FAQ tells you to equip them on your structures to hold off unwanted visitors.",
+      "Not documented by Kefir: where standard fuses come from, how many a Security System holds, how much extra time each adds, whether you receive any alert while logged off, and whether defence, defensive and security modules are the same thing."
+     ]
+    },
+    {
+     "heading": "What raiders can take, and what stays safe",
+     "paragraphs": [
+      "Kefir's texts separate breaking into a base with a decoder from wiping a base off the map, and the weekly wipe clears plots, bases, weapons and cash anyway. Our money guide covers banking and laundering in detail, and our wipe guide covers the weekly reset."
+     ],
+     "bullets": [
+      "Banked money: safe from theft until the next wipe. Laundering through the Laundering Desk at your base takes time, but it protects your funds.",
+      "Loose cash: can be stolen or confiscated.",
+      "Stolen goods stored at your base: at risk. The help center says you can use your base for them, but other players can raid you.",
+      "Vehicle trunks: the pre-launch FAQ says any player can lockpick and raid your vehicle's trunk at any time, anywhere in the city, and the help center says lockpicks are bought on the Black Market.",
+      "A total base wipe: wiping a base off the map requires an extremely rare, loot-only item, which Kefir says keeps total wipes from being spammed or abused. A raid that totally wipes a base lets the attacker seize everything on the property, including furniture, structures and vehicles parked inside. As of the pre-launch FAQ (October 2), that was the only way to steal another player's car.",
+      "After a raid: the same FAQ says ROB RUN makes comebacks easy, because laundered cash is safe from thieves and any surviving structure can be rebuilt.",
+      "The weekly wipe: every seven days all plots, bases, weapons and cash are wiped and converted into jail time and authority, so a base that survives a raid only lasts until then.",
+      "Not documented by Kefir: whether cash still waiting in your Laundering Desk can be taken in a raid, and exactly what a decoder's temporary access lets a raider remove."
+     ]
+    },
+    {
+     "heading": "Defending a base you can't watch: allies, low profile and moving",
+     "paragraphs": [
+      "Kefir's defence advice goes beyond items. The Base Management post says defence comes in many forms: fortify with defensive modules, install raid alerts for you and your allies, or blend in so your base seems like a waste of rare breaching tools. It adds that allies can hold off raiders better than any defence module.",
+      "The same pre-launch post says you can move your entire base and all its contents at any time, to group up with friends, dodge hostile neighbours or snag high-value territory. Kefir hasn't detailed the steps or the cost, or said whether a move follows the normal plot rules. For reference, the help center's rules for renting a plot are that the settlement must have an owner and that plots in level 2 and level 3 districts need special documents from the Black Market. Our settlements guide covers plots and clans."
+     ],
+     "bullets": [
+      "Clans: the Global Map post says fending off raids alone is tough. The pre-launch FAQ (October 2) says up to 100 people can join a single clan, and the help center says founding one requires laundered funds in your bank account. Our reading: since defence modules alert your allies, clanmates who are online may be able to respond while you are not, though Kefir doesn't say whether \"allies\" means clanmates.",
+      "Low profile: the Steam store page warns that the more lavish your refuge, the more intruders you're going to have.",
+      "Location: the Global Map post says special structures can affect surrounding settlements, including by providing extra defence. Kefir hasn't listed which structures do this or how much defence they give."
+     ]
+    },
+    {
+     "heading": "Before you log off: a checklist",
+     "paragraphs": [
+      "Our suggestion, not developer advice. Each step relies on a mechanic Kefir has documented, but none of them makes a base raid-proof."
+     ],
+     "bullets": [
+      "Launder loose cash into the bank, since banked money can't be stolen until the next wipe. Laundering takes time, and Kefir hasn't said whether it continues while you're offline or whether cash in the desk can be raided, so start well before you log off.",
+      "Install fuses in your Security System, and use a red fuse if you have found one.",
+      "Set up defence modules so your allies get raid alerts, and play with a clan or friends who will be online when you aren't.",
+      "Don't leave valuables in a vehicle trunk. Kefir says trunks can be lockpicked at any time, anywhere in the city.",
+      "Don't leave a large pile of stolen goods at your base if you can sell it and launder the cash instead.",
+      "Keep the base looking modest rather than lavish.",
+      "If the same neighbours keep raiding you, consider moving the base.",
+      "Close to the weekly wipe, weigh how much new defence is worth, because the base is wiped at the Federal Raid either way."
+     ]
+    }
+   ],
+   "sourceIds": [
+    "news-faq-oct2",
+    "news-base",
+    "hs-protect",
+    "hs-raid",
+    "news-global-map",
+    "news-update-dec1",
+    "hs-stolen",
+    "hs-bank",
+    "news-faq-nov13",
+    "news-server-schedule",
+    "hs-stash",
+    "hs-lockpick",
+    "hs-wipe",
+    "hs-clan",
+    "steam-store",
+    "hs-rent-plot",
+    "news-update-dec4",
+    "news-patch-nov17",
+    "news-patch-nov20"
+   ],
+   "related": [
+    "base-raids-decoders",
+    "money-bank-laundering",
+    "settlements-clans"
+   ],
+   "published": "2026-12-10",
+   "modified": "2026-12-10"
+  },
+  {
+   "slug": "is-rob-run-made-with-ai",
+   "title": "Is ROB RUN made with AI? What Kefir's Steam disclosures say about AI, roulette and mature content",
+   "seoTitle": "Is ROB RUN Made With AI? Kefir's Steam Disclosure Explained",
+   "category": "Platforms & purchases",
+   "description": "Kefir's Steam page says AI is used in the creation of certain graphic elements in ROB RUN. What it leaves out, plus the roulette and mature content notes.",
+   "answer": "By Kefir's own account, AI was used for some graphics: ROB RUN's Steam store page carries an AI Generated Content Disclosure that reads \"AI is used in the creation of certain graphic elements.\" Kefir does not say which graphics, and the disclosure says nothing about voices, music, code or AI-controlled characters. The same store page says every cop and every criminal is \"a living breathing human\", in other words a real player.",
+   "sections": [
+    {
+     "heading": "What Kefir's Steam disclosure says",
+     "paragraphs": [
+      "ROB RUN's Steam store page has a section titled \"AI Generated Content Disclosure\". It introduces the text as the developer's own description (\"The developers describe how their game uses AI Generated Content like this:\") and then gives one sentence: \"AI is used in the creation of certain graphic elements.\"",
+      "That sentence is the whole disclosure on the store page as of our check (see the \"Sources checked\" date at the top of this page). Developer and publisher are both listed as Kefir.",
+      "Our suggestion, not developer advice: store text can change, so check the live Steam page for the current wording, and if AI use affects whether you play, ask Kefir directly. Its help center lists a support email and official communities (Discord, X, the Steam page, Facebook, Instagram, VK and Telegram)."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "What the disclosure does not say",
+     "paragraphs": [
+      "The disclosure is one line, and none of the Kefir help center articles we checked mention AI, so those texts add no further detail. The store page does not say:"
+     ],
+     "bullets": [
+      "Which graphic elements were made with AI, or how many.",
+      "How AI was used in creating them.",
+      "Anything about voices, music or other audio. The store page lists full audio in English and Russian but says nothing about how it was produced.",
+      "Anything about the game's code.",
+      "Anything about NPCs or AI-controlled characters.",
+      "Whether those graphic elements will change during Early Access. Kefir's list of plans for the full version includes \"Overall polish to visuals, audio, UI and balance based on community feedback\", but the store page does not connect that to the AI disclosure."
+     ]
+    },
+    {
+     "heading": "Are the cops and other players AI?",
+     "paragraphs": [
+      "Not according to the store page. Under \"ONLY REAL PLAYERS\", Kefir writes: \"Every cop and every criminal is a living breathing human with their own agenda,\" and mentions \"15,000 players around you\".",
+      "You can become one of those cops yourself: Kefir's help center says you enlist at the Looty Bay Police Station when slots are open (see our cops guide). Automating your own character is not allowed: Kefir's ban policy lists using \"cheats, bots, scripts, macros, or other unauthorized software or tools\" as grounds for a ban."
+     ],
+     "bullets": []
+    },
+    {
+     "heading": "ROB RUN roulette and gambling: in-game currency only",
+     "paragraphs": [
+      "The store page's Mature Content Description lists \"In-Game Gambling (a roulette mechanic using virtual/in-game currency only)\". Kefir's pre-launch \"First Look at Looty Bay\" post (September 10) places it in the Bar, the neutral hub where you can store a little loot before you have a base: you can meet other players, make deals or \"just take a break from all the action and play roulette\". None of the official texts we checked give the odds or mention a casino.",
+      "Official statements that touch on real money:"
+     ],
+     "bullets": [
+      "Asked whether purchases affect gameplay, Kefir's help center says no: B-Coins can only be used to purchase cosmetic items and do not affect stats, balance or game progression.",
+      "Kefir's community rules prohibit real-money trading, and its ban policy lists selling or reselling in-game items and virtual currency as a reason for a ban.",
+      "For how in-game cash, the bank and laundering work, see our money guide."
+     ]
+    },
+    {
+     "heading": "Mature content: what Kefir lists on Steam",
+     "paragraphs": [
+      "Kefir's Mature Content Description warns that \"RobRun may contain content not appropriate for all ages, or may not be appropriate for viewing at work\". The store text we read shows no age rating, so we don't state one.",
+      "The description lists:"
+     ],
+     "bullets": [
+      "Frequent violence involving firearms, with \"no dismemberment or excessive gore — bodies despawn over time\".",
+      "Partial nudity: a nightclub location featuring a stripper exposing her breasts, and characters wearing revealing or tight clothing.",
+      "Mild references to drug-related substances.",
+      "In-game gambling: the roulette mechanic, using virtual/in-game currency only.",
+      "Criminal gameplay such as robbery, arrest and shootouts with other players."
+     ]
+    },
+    {
+     "heading": "Other facts from the Steam store page",
+     "paragraphs": [],
+     "bullets": [
+      "Developer and publisher: Kefir. Release date and Early Access release date: Nov 4, 2026. Listed genres include Free To Play and Early Access.",
+      "Early Access length, in Kefir's words: \"We expect ROB RUN to be in Early Access for approximately 6–12 months, depending on player feedback and how development progresses.\"",
+      "Kefir calls the current version \"a fully playable online experience\" that \"still needs further polishing, balancing and additional features\".",
+      "The feature list includes In-App Purchases (see the B-Coins note above).",
+      "The feature list also says the game \"Uses Kernel Level Anti-Cheat\" (Easy Anti-Cheat) and requires agreement to a third-party EULA, the ROB RUN EULA. Kefir's help center says using cheats results in a permanent ban; more in our anti-cheat guide.",
+      "Languages: six. English and Russian have interface, full audio and subtitles; French, German, Spanish (Spain) and Portuguese (Brazil) have interface and subtitles."
+     ]
+    }
+   ],
+   "sourceIds": [
+    "steam-store",
+    "hs-ban-policy",
+    "hs-p2w",
+    "hs-community-rules",
+    "hs-contact",
+    "hs-cop",
+    "hs-eac",
+    "news-first-look"
+   ],
+   "related": [
+    "platforms-pay-to-win",
+    "anti-cheat-bans",
+    "money-bank-laundering"
+   ],
+   "published": "2026-12-10",
+   "modified": "2026-12-10"
   }
  ]
 }

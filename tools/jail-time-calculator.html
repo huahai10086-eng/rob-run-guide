@@ -1,0 +1,37 @@
+<section class="tool" id="jail-calc" aria-labelledby="jail-calc-h">
+<h2 id="jail-calc-h">Jail time calculator</h2>
+<form class="tool-form" onsubmit="return false">
+<label>Your jail time now (years)<input type="number" id="jc-now" min="0" step="1" value="0" inputmode="numeric"></label>
+<label>Jail time you expect per day (years, the daily limit is 40)<input type="number" id="jc-rate" min="1" max="40" step="1" value="40" inputmode="numeric"></label>
+<label>Target (years)<input type="number" id="jc-target" min="1" step="1" value="500" inputmode="numeric"></label>
+</form>
+<p class="tool-out" id="jc-out" aria-live="polite">At the 40-year daily limit, going from 0 to 500 years takes at least 13 days.</p>
+<p class="small">Our arithmetic, not an official figure. It only applies the 40-year daily limit from Kefir's Dec 4, 2026 update. Kefir hasn't explained how the 40-year per-server cap works across wipes and server changes, so real progress can be slower. 500 years is the jail time route into the Veterans server; you also need TPM 2.0 and Secure Boot.</p>
+</section>
+<script>
+(function () {
+  var root = document.getElementById('jail-calc');
+  if (!root) return;
+  var now = root.querySelector('#jc-now'), rate = root.querySelector('#jc-rate'), target = root.querySelector('#jc-target'), out = root.querySelector('#jc-out');
+  function num(el, min, max) {
+    var v = Math.floor(Number(el.value));
+    if (!isFinite(v)) v = min;
+    return Math.min(max, Math.max(min, v));
+  }
+  function run() {
+    var have = num(now, 0, 1e7), goal = num(target, 1, 1e7), perDay = num(rate, 1, 1000);
+    var capped = perDay > 40;
+    if (capped) perDay = 40;
+    var need = goal - have;
+    if (need <= 0) {
+      out.textContent = 'You already have ' + have + ' years — enough for a ' + goal + '-year target.' + (goal === 500 ? ' For the Veterans server you still need TPM 2.0 and Secure Boot enabled.' : '');
+      return;
+    }
+    var days = Math.ceil(need / perDay);
+    var when = new Date(Date.now() + days * 86400000).toLocaleDateString('en', { month: 'short', day: 'numeric' });
+    out.textContent = 'You need ' + need + ' more years. At ' + perDay + ' years a day that takes at least ' + days + (days === 1 ? ' day' : ' days') + ' (around ' + when + ' if you hit it every day).' + (capped ? ' We capped your daily figure at 40, the published daily limit.' : '');
+  }
+  [now, rate, target].forEach(function (el) { el.addEventListener('input', run); });
+  run();
+})();
+</script>

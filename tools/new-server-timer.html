@@ -1,0 +1,53 @@
+<section class="tool" id="server-timer" aria-labelledby="server-timer-h">
+<h2 id="server-timer-h">Next scheduled fresh servers</h2>
+<div class="tool-grid">
+<div class="tool-cell"><b>EU</b><span class="tool-big" data-left="eu">17:00 UTC daily</span><small data-at="eu">Every day at 5 PM UTC</small></div>
+<div class="tool-cell"><b>East US</b><span class="tool-big" data-left="us">20:00 ET daily</span><small data-at="us">Every day at 8 PM Eastern Time</small></div>
+</div>
+<p class="small">Countdown to the daily openings in Kefir's Nov 4, 2026 schedule ("at least one fresh server per day in each region"), shown in your own time zone. Extra servers open automatically when needed, so a new server can appear at other times too. This is a schedule, not a live server list.</p>
+</section>
+<script>
+(function () {
+  var root = document.getElementById('server-timer');
+  if (!root || !window.Intl) return;
+  function nyOffset(ms) {
+    // milliseconds that New York local time is ahead of UTC at instant ms (negative)
+    var p = {};
+    new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hourCycle: 'h23', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric', second: 'numeric' })
+      .formatToParts(new Date(ms)).forEach(function (x) { p[x.type] = +x.value; });
+    return Date.UTC(p.year, p.month - 1, p.day, p.hour % 24, p.minute, p.second) - Math.floor(ms / 1000) * 1000;
+  }
+  function nextEU(now) {
+    var d = new Date(now);
+    var t = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate(), 17, 0, 0);
+    return t > now ? t : t + 86400000;
+  }
+  function nextUS(now) {
+    var p = {};
+    new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', year: 'numeric', month: 'numeric', day: 'numeric' })
+      .formatToParts(new Date(now)).forEach(function (x) { p[x.type] = +x.value; });
+    for (var add = 0; add < 3; add++) {
+      var wall = Date.UTC(p.year, p.month - 1, p.day + add, 20, 0, 0);
+      var t = wall - nyOffset(wall + 5 * 3600000);
+      t = wall - nyOffset(t);
+      if (t > now) return t;
+    }
+    return 0;
+  }
+  function left(ms) {
+    var s = Math.max(0, Math.floor(ms / 1000));
+    var h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), r = s % 60;
+    return (h ? h + ' h ' : '') + (h || m ? m + ' min ' : '') + (r < 10 ? '0' : '') + r + ' s';
+  }
+  var fmt = { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short' };
+  function tick() {
+    var now = Date.now();
+    [['eu', nextEU(now)], ['us', nextUS(now)]].forEach(function (r) {
+      if (!r[1]) return;
+      root.querySelector('[data-left="' + r[0] + '"]').textContent = 'in ' + left(r[1] - now);
+      root.querySelector('[data-at="' + r[0] + '"]').textContent = new Date(r[1]).toLocaleString('en', fmt);
+    });
+  }
+  try { tick(); setInterval(tick, 1000); } catch (err) { /* keep the static schedule text */ }
+})();
+</script>

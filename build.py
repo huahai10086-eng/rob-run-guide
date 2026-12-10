@@ -15,14 +15,22 @@ pages = []  # (url, lastmod)
 def url(p):
     return BASE + p.lstrip('/')
 
-def link_text(t):
-    """escape, then turn 'our X guide' mentions into links"""
+def link_text(t, self_slug=None):
+    """escape, then turn 'our X guide' mentions into links (never to the page itself)"""
     out = e(t)
-    for slug, label in [('jail-time', 'jail time guide'), ('servers', 'servers guide'), ('error-codes', 'error code guide'), ('wipe', 'wipe guide'), ('money-bank-laundering', 'money guide'), ('beginner-guide', 'beginner guide'), ('cops-police', 'cops guide'), ('settlements-clans', 'settlements guide'), ('base-raids-decoders', 'raids guide'), ('veterans-server-tpm-secure-boot', 'Veterans server guide'), ('streamer-mode', 'streamer mode guide'), ('patch-notes', 'latest patch notes'), ('anti-cheat-bans', 'anti-cheat guide')]:
+    for slug, label in [('jail-time', 'jail time guide'), ('servers', 'servers guide'), ('error-codes', 'error code guide'), ('wipe', 'wipe guide'), ('money-bank-laundering', 'money guide'), ('beginner-guide', 'beginner guide'), ('cops-police', 'cops guide'), ('settlements-clans', 'settlements guide'), ('base-raids-decoders', 'raids guide'), ('veterans-server-tpm-secure-boot', 'Veterans server guide'), ('streamer-mode', 'streamer mode guide'), ('patch-notes', 'latest patch notes'), ('anti-cheat-bans', 'anti-cheat guide'), ('new-server-timer', 'new server timer'), ('jail-time-calculator', 'jail time calculator'), ('offline-raids', 'offline raid guide'), ('vehicles', 'cars guide')]:
+        if slug == self_slug or slug not in gmap:
+            continue
         out = out.replace(label, f'<a href="{url(slug + "/")}">{label}</a>', 1)
     return out
 
 CSS = open(os.path.join(ROOT, 'assets', 'site.css')).read()
+TOOLS_DIR = os.path.join(ROOT, 'tools')
+
+def tool_html(slug):
+    """optional interactive widget for a guide: tools/<slug>.html, inserted after the short answer"""
+    f = os.path.join(TOOLS_DIR, slug + '.html')
+    return open(f).read() if os.path.exists(f) else ''
 
 def layout(path, title, desc, body, schema=None, noindex=False):
     canonical = ORIGIN + url(path)
@@ -62,7 +70,9 @@ def build():
         (gmap['vehicles'], 'How do I get my own car or a helicopter?'), (gmap['settlements-clans'], 'How do settlements and clans work?'), (gmap['platforms-pay-to-win'], 'Is ROB RUN on PS5 — and is it pay to win?'),
         (gmap['veterans-server-tpm-secure-boot'], 'How do I get into the Veterans server (TPM 2.0, Secure Boot)?'), (gmap['patch-notes'], 'What changed in the latest update?'),
         (gmap['streamer-mode'], 'How do I set up Streamer Mode with OBS?'), (gmap['anti-cheat-bans'], 'How do I report a cheater or appeal a ban?'),
-        (gmap['jail-time-limit'], 'What is the jail time limit now?'), (gmap['secure-boot-errors'], 'How do I fix Secure Boot error E-0511 or E-0512?'), (gmap['tpm-errors'], 'How do I fix TPM error E-0522 or E-0531?')])
+        (gmap['jail-time-limit'], 'What is the jail time limit now?'), (gmap['secure-boot-errors'], 'How do I fix Secure Boot error E-0511 or E-0512?'), (gmap['tpm-errors'], 'How do I fix TPM error E-0522 or E-0531?')] + [(gmap[k], q) for k, q in [
+        ('new-server-timer', 'When does the next fresh server open?'), ('jail-time-calculator', 'How long until I have 500 years of jail time?'),
+        ('offline-raids', 'Can my base be raided while I am offline?'), ('is-rob-run-made-with-ai', 'Is ROB RUN made with AI?')] if k in gmap])
     home = f'''<main id="main"><section class="hero"><div class="wrap"><p class="kicker">ROB RUN · Early Access on Steam since Nov 4, 2026</p>
 <h1>ROB RUN guides that show their sources.</h1><p class="lede">Straight answers on wipes, servers, the Veterans server, jail time, money, raids, cops, cars, clans, bans and error codes — taken from Kefir's own help center and Steam announcements, with the date we checked them.</p>
 <ul class="quick">{quick}</ul></div></section>
@@ -73,11 +83,11 @@ def build():
     for g in guides:
         bib = [src[i] for i in g['sourceIds']]
         rel = [gmap[s] for s in g['related']]
-        secs = ''.join(f'<section id="s{i + 1}"><h2>{e(s["heading"])}</h2>' + ''.join(f'<p>{link_text(p)}</p>' for p in s['paragraphs']) + (('<ul>' + ''.join(f'<li>{link_text(b)}</li>' for b in s['bullets']) + '</ul>') if s['bullets'] else '') + '</section>' for i, s in enumerate(g['sections']))
+        secs = ''.join(f'<section id="s{i + 1}"><h2>{e(s["heading"])}</h2>' + ''.join(f'<p>{link_text(p, g["slug"])}</p>' for p in s['paragraphs']) + (('<ul>' + ''.join(f'<li>{link_text(b, g["slug"])}</li>' for b in s['bullets']) + '</ul>') if s['bullets'] else '') + '</section>' for i, s in enumerate(g['sections']))
         toc = ''.join(f'<a href="#s{i + 1}">{e(s["heading"])}</a>' for i, s in enumerate(g['sections']))
         body = f'''<main id="main" class="wrap article"><p class="crumbs"><a href="{url('')}">Home</a> / {e(g["category"])}</p>
 <header><p class="kicker">{e(g["category"])}</p><h1>{e(g["title"])}</h1><p class="lede">{e(g["description"])}</p><p class="byline">{e(cfg["title"])} editorial · Sources checked {e(g.get("modified", CHECKED))}</p></header>
-<div class="cols"><article><div class="answer"><b>Short answer</b><p>{e(g["answer"])}</p></div>{secs}
+<div class="cols"><article><div class="answer"><b>Short answer</b><p>{e(g["answer"])}</p></div>{tool_html(g["slug"])}{secs}
 <section class="sources" id="sources"><h2>Sources</h2><ol>{''.join(f'<li><a href="{e(s["url"])}" rel="nofollow noopener">{e(s["title"])}</a></li>' for s in bib)}</ol><p class="small">Checked {e(g.get("modified", CHECKED))}. Our own suggestions are labelled as such.</p></section>
 <section class="related"><h2>Keep reading</h2>{''.join(f'<a href="{url(r["slug"] + "/")}">{e(r["title"])} →</a>' for r in rel)}</section></article>
 <aside><b>On this page</b>{toc}<a href="#sources">Sources</a></aside></div></main>'''
@@ -99,6 +109,7 @@ def build():
     layout('404.html', 'Page not found', 'This page does not exist.', f'<main id="main" class="wrap article narrow"><h1>Page not found</h1><p>Try the <a href="{url("")}">guide index</a>.</p></main>', noindex=True)
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{e(ORIGIN + url(p))}</loc><lastmod>{m}</lastmod></url>' for p, m in pages) + '</urlset>\n'
     open(os.path.join(DIST, 'sitemap.xml'), 'w').write(sm)
+    open(os.path.join(DIST, 'sitemap.txt'), 'w').write(''.join(ORIGIN + url(p) + '\n' for p, m in pages))
     open(os.path.join(DIST, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {ORIGIN + url("sitemap.xml")}\n')
     open(os.path.join(DIST, '.nojekyll'), 'w').write('')
     print(json.dumps({'pages': len(pages), 'guides': len(guides), 'origin': ORIGIN + BASE}))
