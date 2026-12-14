@@ -18,7 +18,7 @@ def url(p):
 def link_text(t, self_slug=None):
     """escape, then turn 'our X guide' mentions into links (never to the page itself)"""
     out = e(t)
-    for slug, label in [('jail-time', 'jail time guide'), ('servers', 'servers guide'), ('error-codes', 'error code guide'), ('wipe', 'wipe guide'), ('money-bank-laundering', 'money guide'), ('beginner-guide', 'beginner guide'), ('cops-police', 'cops guide'), ('settlements-clans', 'settlements guide'), ('base-raids-decoders', 'raids guide'), ('veterans-server-tpm-secure-boot', 'Veterans server guide'), ('streamer-mode', 'streamer mode guide'), ('patch-notes', 'latest patch notes'), ('anti-cheat-bans', 'anti-cheat guide'), ('new-server-timer', 'new server timer'), ('jail-time-calculator', 'jail time calculator'), ('offline-raids', 'offline raid guide'), ('vehicles', 'cars guide')]:
+    for slug, label in [('jail-time', 'jail time guide'), ('servers', 'servers guide'), ('error-codes', 'error code guide'), ('wipe', 'wipe guide'), ('money-bank-laundering', 'money guide'), ('beginner-guide', 'beginner guide'), ('cops-police', 'cops guide'), ('settlements-clans', 'settlements guide'), ('base-raids-decoders', 'raids guide'), ('veterans-server-tpm-secure-boot', 'Veterans server guide'), ('streamer-mode', 'streamer mode guide'), ('patch-notes', 'latest patch notes'), ('anti-cheat-bans', 'anti-cheat guide'), ('new-server-timer', 'new server timer'), ('jail-time-calculator', 'jail time calculator'), ('offline-raids', 'offline raid guide'), ('vehicles', 'cars guide'), ('solo-mode-cops', 'Solo mode guide'), ('decoders', 'decoder guide'), ('arrested-lose-money', 'arrest and money guide'), ('bribes-surrender', 'bribe guide')]:
         if slug == self_slug or slug not in gmap:
             continue
         out = out.replace(label, f'<a href="{url(slug + "/")}">{label}</a>', 1)
@@ -67,12 +67,14 @@ def build():
         (gmap['wipe'], 'When is the wipe and what do I keep?'), (gmap['servers'], 'How do I change server or join a friend?'),
         (gmap['jail-time'], 'What does jail time do now?'), (gmap['money-bank-laundering'], 'How do I open a bank account?'),
         (gmap['base-raids-decoders'], 'How do decoders and base raids work?'), (gmap['error-codes'], 'What does my error code mean?'), (gmap['cops-police'], 'How do I become a cop?'),
-        (gmap['vehicles'], 'How do I get my own car or a helicopter?'), (gmap['settlements-clans'], 'How do settlements and clans work?'), (gmap['platforms-pay-to-win'], 'Is ROB RUN on PS5 — and is it pay to win?'),
+        (gmap['vehicles'], 'Can people steal your car — and how do you own one?'), (gmap['settlements-clans'], 'How do settlements and clans work?'), (gmap['platforms-pay-to-win'], 'Is ROB RUN on PS5 — and is it pay to win?'),
         (gmap['veterans-server-tpm-secure-boot'], 'How do I get into the Veterans server (TPM 2.0, Secure Boot)?'), (gmap['patch-notes'], 'What changed in the latest update?'),
         (gmap['streamer-mode'], 'How do I set up Streamer Mode with OBS?'), (gmap['anti-cheat-bans'], 'How do I report a cheater or appeal a ban?'),
         (gmap['jail-time-limit'], 'What is the jail time limit now?'), (gmap['secure-boot-errors'], 'How do I fix Secure Boot error E-0511 or E-0512?'), (gmap['tpm-errors'], 'How do I fix TPM error E-0522 or E-0531?')] + [(gmap[k], q) for k, q in [
         ('new-server-timer', 'When does the next fresh server open?'), ('jail-time-calculator', 'How long until I have 500 years of jail time?'),
-        ('offline-raids', 'Can my base be raided while I am offline?'), ('is-rob-run-made-with-ai', 'Is ROB RUN made with AI?')] if k in gmap])
+        ('offline-raids', 'Can my base be raided while I am offline?'), ('is-rob-run-made-with-ai', 'Is ROB RUN made with AI?'),
+        ('solo-mode-cops', 'How does Solo mode work and how many cops are there?'), ('decoders', 'How do decoders work and how do you get one?'),
+        ('arrested-lose-money', 'Do I lose all my money when arrested?'), ('bribes-surrender', 'How do bribes and surrendering to cops work?')] if k in gmap])
     home = f'''<main id="main"><section class="hero"><div class="wrap"><p class="kicker">ROB RUN · Early Access on Steam since Nov 4, 2026</p>
 <h1>ROB RUN guides that show their sources.</h1><p class="lede">Straight answers on wipes, servers, the Veterans server, jail time, money, raids, cops, cars, clans, bans and error codes — taken from Kefir's own help center and Steam announcements, with the date we checked them.</p>
 <ul class="quick">{quick}</ul></div></section>

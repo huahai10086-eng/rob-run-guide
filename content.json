@@ -319,6 +319,16 @@
    "id": "news-update-dec4",
    "title": "Update (Dec 4, 2026)",
    "url": "https://store.steampowered.com/news/app/4262460/view/1851095567578528"
+  },
+  {
+   "id": "news-update-dec10",
+   "title": "Update (Dec 10, 2026)",
+   "url": "https://store.steampowered.com/news/app/4262460/view/1851729137113431"
+  },
+  {
+   "id": "news-hotfix-dec11",
+   "title": "Hotfix (Dec 11, 2026)",
+   "url": "https://store.steampowered.com/news/app/4262460/view/1851729137119017"
   }
  ],
  "guides": [
@@ -441,6 +451,7 @@
      "heading": "Recent server changes",
      "paragraphs": [],
      "bullets": [
+      "Dec 10–11 updates: added a temporary Solo mode in the city (no parties, 3 cops) alongside Mixed mode (4 cops after the Dec 11 hotfix), and further tightened city matchmaking to reduce encounters between servers with vastly different wipe ages.",
       "Dec 1 update: city matchmaking now pairs servers even closer in wipe age, plus connection improvements.",
       "Nov 17 patch: progress and Battle Pass points now carry over if you change regions.",
       "Nov 20 patch: friends who are online are shown in the server list, so you can see where they are playing.",
@@ -480,17 +491,20 @@
     "news-anticheat-nov23",
     "hs-contact",
     "news-update-dec1",
-    "hs-server-choice"
+    "hs-server-choice",
+    "news-update-dec10",
+    "news-hotfix-dec11"
    ],
    "related": [
     "veterans-server-tpm-secure-boot",
     "wipe",
     "error-codes",
     "jail-time",
-    "new-server-timer"
+    "new-server-timer",
+    "solo-mode-cops"
    ],
    "published": "2026-11-29",
-   "modified": "2026-12-10"
+   "modified": "2026-12-14"
   },
   {
    "slug": "jail-time",
@@ -641,12 +655,14 @@
     "news-faq-nov13"
    ],
    "related": [
+    "bribes-surrender",
+    "arrested-lose-money",
     "base-raids-decoders",
     "jail-time",
     "wipe"
    ],
    "published": "2026-11-29",
-   "modified": "2026-11-29"
+   "modified": "2026-12-14"
   },
   {
    "slug": "base-raids-decoders",
@@ -659,7 +675,7 @@
     {
      "heading": "How a raid works",
      "paragraphs": [
-      "A decoder used on another player's Security System gives temporary access to the building. The owners can repair the system and shut you out, so raids are a race. Breach decoders are not sold off a shelf, according to the developer's FAQ, so raiders have to pick targets carefully. The launch update increased the maximum stack size for decoders."
+      "A decoder used on another player's Security System gives temporary access to the building. The owners can repair the system and shut you out, so raids are a race. Breach decoders are not sold off a shelf, according to the developer's FAQ, so raiders have to pick targets carefully. The launch update increased the maximum stack size for decoders. For every official detail on decoders, fuses and what Kefir hasn't published yet, see our decoder guide."
      ],
      "bullets": [
       "Getting over a fence (even by car) does not grant access to buildings — the developer says fences slow intruders rather than block them, and has said it will make breaching property harder."
@@ -711,13 +727,14 @@
     "news-update-dec1"
    ],
    "related": [
+    "decoders",
     "money-bank-laundering",
     "wipe",
     "jail-time",
     "offline-raids"
    ],
    "published": "2026-11-29",
-   "modified": "2026-12-10"
+   "modified": "2026-12-14"
   },
   {
    "slug": "error-codes",
@@ -866,7 +883,8 @@
     {
      "heading": "Why it is hard to get a cop slot",
      "paragraphs": [
-      "In its Nov 13 FAQ the developer said adding more cops risks breaking the balance, so slot changes are made cautiously. Kefir acknowledged the wait for an open slot and said it will work on improving police duty — no date was given."
+      "In its Nov 13 FAQ the developer said adding more cops risks breaking the balance, so slot changes are made cautiously. Kefir acknowledged the wait for an open slot and said it will work on improving police duty — no date was given.",
+      "Since December 10–11, 2026, Kefir has also split city matchmaking into a temporary Solo mode (3 cops, no parties) and Mixed mode (4 cops after the December 11 hotfix; it briefly went to 5 on December 10). See our Solo mode guide for the full comparison."
      ],
      "bullets": []
     },
@@ -878,7 +896,8 @@
      "bullets": [
       "Cops only lose department-issued gear when they die; their personal items stay.",
       "Kefir describes the role as lower risk and lower reward than playing a criminal, on purpose.",
-      "On a fresh server, patrol cops only have pistols; better gear unlocks as the server gets older. Cop respawn time grows with each consecutive death."
+      "On a fresh server, patrol cops only have pistols; better gear unlocks as the server gets older. Cop respawn time grows with each consecutive death.",
+      "Dec 10 update: cop gear refill time increased by 2 seconds, and cops now carry fewer flashbangs."
      ]
     },
     {
@@ -888,14 +907,14 @@
      ],
      "bullets": [
       "Surrender: your bag contents are confiscated, but you keep the gear you have equipped. Dying instead usually costs your inventory (see our beginner guide).",
-      "Bribe: if you have money in the bank you can offer one. If the cop accepts, you keep everything in your bag and the cop gets a solid payout. A bank account needs laundered money — see our money guide.",
+      "Bribe: if you have money in the bank you can offer one. If the cop accepts, you keep everything in your bag and the cop gets a solid payout. See our bribe guide and arrest and money guide for what stays safe when caught.",
       "Surrendering and going back to prison is also currently how you change servers — see our servers guide."
      ]
     },
     {
      "heading": "Solo against a group of cops",
      "paragraphs": [
-      "Kefir's advice is not to engage head-on: scout your route, hide your getaway car, disable alarms and intimidate NPCs. Criminal vehicles are more maneuverable than police cruisers, and ramps around the city help shake a chase. Solo players start at Notoriety level 4 and get bonuses when selling goods and collecting loot."
+      "Kefir's advice is not to engage head-on: scout your route, hide your getaway car, disable alarms and intimidate NPCs. Criminal vehicles are more maneuverable than police cruisers, and ramps around the city help shake a chase. Since the December 10 update, solo players in Mixed mode start at Notoriety level 5 (up from 4) and still get solo perks, whereas the temporary Solo mode disables solo bonuses and lowers the cop count to 3 — see our Solo mode guide."
      ],
      "bullets": [
       "Our suggestion, not developer advice: keep enough laundered money in the bank to afford a bribe before a big heist — it is the only option that saves the bag."
@@ -911,40 +930,65 @@
     "news-server-schedule",
     "news-patch-nov20",
     "news-gameplay",
-    "news-faq-oct2"
+    "news-faq-oct2",
+    "news-update-dec10",
+    "news-hotfix-dec11",
+    "hs-notoriety"
    ],
    "related": [
+    "solo-mode-cops",
+    "bribes-surrender",
+    "arrested-lose-money",
     "beginner-guide",
-    "money-bank-laundering",
-    "servers"
+    "money-bank-laundering"
    ],
    "published": "2026-11-30",
-   "modified": "2026-11-30"
+   "modified": "2026-12-14"
   },
   {
    "slug": "vehicles",
    "category": "Vehicles",
-   "title": "ROB RUN cars and helicopter: free rentals, owning, upgrades and trunks",
-   "seoTitle": "ROB RUN Cars: Can Your Car Be Stolen? Owning, Upgrades & Helicopter",
-   "description": "How vehicles work in ROB RUN: the free rental car, what you need to buy and keep your own car, vehicle modules, how to get a helicopter, and whether cars can be stolen.",
-   "answer": "If you have no active vehicle, rent a car for free at the nearest Parking Terminal. To buy your own car you need a land plot with a house or garage, where its key goes into your key locker; upgrade it with modules. A helicopter can only be bought with a base in the central district, or found in loot. Other players can't drive off with your own car unless they take your whole base in a total raid, but anyone can lockpick its trunk.",
+   "title": "Can people steal your car in ROB RUN? Car keys, trunks, buying, upgrades and helicopters",
+   "seoTitle": "Can People Steal Your Car in ROB RUN? Keys, Trunks & Keeping Cars",
+   "description": "No one can just drive off with your owned car in ROB RUN — only a total base wipe takes parked rides, though anyone can lockpick your trunk. Keys, wipes & more.",
+   "answer": "Only by taking your whole base with it. Per Kefir's FAQ, another player can seize your owned car only through a total base wipe (which requires an ultra-rare, loot-only item), though anyone can lockpick your vehicle's trunk anywhere in the city. Kefir hasn't documented whether a free rental car or a car parked outside can be driven away. To own a car you need a plot with a house or garage and its key in your key locker; otherwise grab a free rental at the nearest Parking Terminal.",
    "sections": [
+    {
+     "heading": "Can people steal your car — and can you steal cars?",
+     "paragraphs": [
+      "Kefir's pre-launch FAQ answers \"Can you steal another player's car?\" directly: \"For now, only if you take their whole house with it.\" A base raid that totally wipes a base — which needs an ultra-rare, loot-only item — lets the raider seize everything on the property, including furniture, structures and rides parked inside. See our raids guide and decoder guide for how ordinary decoder raids differ from a total base wipe.",
+      "What Kefir hasn't documented: the help center and Steam announcements do not say whether another player can drive off with a free rental car or an owned car you leave unattended in the street, or how car keys work if you drop one. We only state what Kefir has published."
+     ],
+     "bullets": [
+      "Vehicle trunks are never safe: Kefir says any player can buy a lockpick on the Black Market and crack into other players' vehicle trunks — including cop cars — at any time, anywhere in the city.",
+      "Can you steal cars yourself? Kefir's Nov 13 FAQ gives one official example: a jammer is needed to steal the Buletti from the Grand Hotel. Since launch (Nov 4), the Buletti can no longer transport shipments. Kefir hasn't listed other vehicles stolen that way."
+     ]
+    },
+    {
+     "heading": "Car keys and buying your own car",
+     "paragraphs": [
+      "To purchase your own vehicle you need a plot of land with a house or garage, then store the car's key in your key locker. That makes renting a plot (see our settlements guide) the real first step to owning a car."
+     ],
+     "bullets": [
+      "No room for another car? The developer's Base Management post says you can build a garage at your base.",
+      "Vehicle keys can also turn up in loot, according to the Gameplay Overview."
+     ]
+    },
+    {
+     "heading": "Do you keep a car you buy? Wipes and deaths",
+     "paragraphs": [
+      "Kefir's wipe article lists what carries over from one seven-day cycle to the next: cosmetics, player name, tutorial progress, settings and accumulated jail time. Vehicles are not on that list, and the plots and bases that owning a car depends on are wiped every cycle (you need a plot with a house or garage to buy a car, and its key lives in your key locker there).",
+      "Our reading, not an official rule: treat a car you buy as lasting until the next Federal Raid, not forever. Kefir hasn't published a separate statement about vehicles at the wipe; we'll update this if it does.",
+      "Kefir's \"What do I lose when I die?\" article covers your inventory and gear, not vehicles. Within a cycle, the only documented way someone else takes your owned car is a total base wipe with the ultra-rare, loot-only item. If you have no active vehicle, a free rental is always available at the nearest Parking Terminal. Our wipe guide has the full carry-over list."
+     ],
+     "bullets": []
+    },
     {
      "heading": "The free rental car",
      "paragraphs": [
       "Kefir's help center: if you don't have an active vehicle, you can rent a car for free at the nearest Parking Terminal. Everyone starts with a cheap rental; better rides come later."
      ],
      "bullets": []
-    },
-    {
-     "heading": "Buying your own car",
-     "paragraphs": [
-      "To purchase your own vehicle you need to buy a plot of land with a house or garage, then store the car's key in your key locker. That makes a plot (see our settlements guide) the real first step to owning a car."
-     ],
-     "bullets": [
-      "No room for another car? The developer's base post says you can build a garage at your base.",
-      "Vehicle keys can also turn up in loot, according to the Gameplay Overview."
-     ]
     },
     {
      "heading": "Upgrading with vehicle modules",
@@ -961,31 +1005,12 @@
      "bullets": []
     },
     {
-     "heading": "Can someone steal my car — and can you steal cars?",
-     "paragraphs": [
-      "Per the developer's pre-launch FAQ: only by taking your whole house with it. A total base raid — which needs an ultra-rare, loot-only item — lets the raider seize everything on the property, including parked vehicles. Separately, any player can lockpick your trunk anywhere in the city, so don't treat a trunk as storage. See our raids guide."
-     ],
-     "bullets": [
-      "Stealing cars yourself: Kefir's Nov 13 FAQ gives one official example — a jammer is needed to steal the Buletti from the Grand Hotel. Since launch, the Buletti can no longer carry shipments.",
-      "Trunks: a lockpick from the Black Market opens other players' vehicle trunks, including cop cars."
-     ]
-    },
-    {
-     "heading": "Do you keep your car? Wipes, deaths and buying one",
-     "paragraphs": [
-      "Kefir's wipe article lists what carries over from one seven-day cycle to the next: cosmetics, player name, tutorial progress, settings and accumulated jail time. Vehicles are not on that list, and the plots and bases that own a car depends on are wiped every cycle (you need a plot with a house or garage to buy a car, and its key lives in your key locker there).",
-      "Our reading, not an official rule: treat a car you buy as lasting until the next Federal Raid, not forever. Kefir hasn't published a separate statement about vehicles at the wipe; we'll update this if it does.",
-      "Kefir's \"What do I lose when I die?\" article covers your inventory and gear, not vehicles. Within a cycle, the official way someone else takes your own car is a total base raid with the ultra-rare, loot-only item, which seizes everything on the property, including parked vehicles. If you have no active vehicle, a free rental is always available at the nearest Parking Terminal. Our wipe guide has the full carry-over list."
-     ],
-     "bullets": []
-    },
-    {
      "heading": "Cars in heists and chases",
      "paragraphs": [
       "Kefir says criminal vehicles are more maneuverable than police cruisers and city ramps help lose a chase. Since launch, the Buletti can no longer transport shipments."
      ],
      "bullets": [
-      "Our suggestion: park your getaway car out of sight before masking up — the developer lists hiding it among the ways solo players beat cops."
+      "Our suggestion: park your getaway car out of sight before masking up — the developer lists hiding it among the ways solo players beat cops — and never store valuables in the trunk."
      ]
     }
    ],
@@ -1004,12 +1029,14 @@
     "hs-death"
    ],
    "related": [
-    "settlements-clans",
+    "decoders",
+    "offline-raids",
     "base-raids-decoders",
+    "settlements-clans",
     "cops-police"
    ],
    "published": "2026-11-30",
-   "modified": "2026-12-10"
+   "modified": "2026-12-14"
   },
   {
    "slug": "settlements-clans",
@@ -1160,7 +1187,7 @@
     {
      "heading": "Notoriety",
      "paragraphs": [
-      "The longer your crime spree in Looty Bay, the higher your Notoriety level. Higher Notoriety means better loot and payout rates, with more risk. Solo players start at Notoriety level 4."
+      "The longer your crime spree in Looty Bay, the higher your Notoriety level. Higher Notoriety means better loot and payout rates, with more risk. Since the December 10, 2026 update, solo players in Mixed mode start at Notoriety level 5 (raised from 4), while the temporary Solo mode disables solo bonuses — see our Solo mode guide."
      ],
      "bullets": []
     },
@@ -1183,15 +1210,19 @@
     "news-first-look",
     "news-server-schedule",
     "news-faq-nov13",
-    "news-base"
+    "news-base",
+    "news-update-dec10",
+    "hs-notoriety"
    ],
    "related": [
+    "solo-mode-cops",
+    "arrested-lose-money",
     "cops-police",
     "money-bank-laundering",
     "wipe"
    ],
    "published": "2026-11-30",
-   "modified": "2026-11-30"
+   "modified": "2026-12-14"
   },
   {
    "slug": "platforms-pay-to-win",
@@ -1370,10 +1401,34 @@
    "slug": "patch-notes",
    "category": "Updates",
    "title": "ROB RUN patch notes: every update since launch, newest first",
-   "seoTitle": "ROB RUN Patch Notes & Updates (Latest: Dec 4, 2026)",
-   "description": "Plain-English summary of every ROB RUN update since the Nov 4, 2026 Early Access launch: the Dec 4 jail time cap, Dec 1 restricted servers and red fuse, the Nov 23 anti-cheat plan, Nov 20 friend list and Nov 17 jail time limits.",
-   "answer": "The latest ROB RUN update arrived on December 4, 2026: jail time for progression on a single server is now capped at 40 years (the 40-year daily limit stays), the game explains TPM 2.0 and Secure Boot errors when you enter restricted servers, settlement owners' names are hidden from outsiders and hiding players can't use voice chat. The bigger December 1 update opened the Veterans server and added the red fuse.",
+   "seoTitle": "ROB RUN Patch Notes & Updates (Latest: Dec 11, 2026)",
+   "description": "Plain-English summary of every ROB RUN update since the Nov 4, 2026 launch: the Dec 11 hotfix (4 cops back in Mixed mode), Dec 10 experimental Solo mode and police balance, Dec 4 jail time cap, Dec 1 Veterans server and earlier patches.",
+   "answer": "The latest ROB RUN updates arrived on December 10 and 11, 2026: Kefir added a temporary Solo mode in the city (no parties, no Solo bonuses, 3 cops), raised the Solo starting bonus in Mixed mode to Notoriety level 5, adjusted police gear refill time (+2 seconds), reduced cop flashbangs and raised the Most Wanted threshold. Mixed mode was raised to 5 cops on December 10 and brought back to 4 cops in the December 11 hotfix, alongside tighter wipe-age matchmaking in the city.",
    "sections": [
+    {
+     "heading": "December 11, 2026 — Hotfix",
+     "paragraphs": [
+      "A quick follow-up one day after the Solo mode experiment:"
+     ],
+     "bullets": [
+      "Brought back 4 cops in Mixed mode (reverting the December 10 bump to 5 cops) — see our Solo mode guide.",
+      "Adjusted city matchmaking rules to reduce encounters between players from servers with vastly different wipe ages."
+     ]
+    },
+    {
+     "heading": "December 10, 2026 — Experimental Update (Solo Mode & Police Balance)",
+     "paragraphs": [
+      "Kefir called this a small experimental update and said it will monitor Solo mode and may tweak or disable it later:"
+     ],
+     "bullets": [
+      "Added a temporary Solo mode in the city that players in a party cannot join. Solo bonuses are disabled there and the number of cops is reduced to 3; solo players can still enter Mixed mode.",
+      "Increased the Solo bonus in Mixed mode: solo players now start at Notoriety level 5 right away (up from 4).",
+      "Increased the number of cops in Mixed mode to 5 (brought back to 4 the next day in the December 11 hotfix).",
+      "Increased cop gear refill time by 2 seconds and reduced the number of flashbangs cops carry.",
+      "Increased the threshold for the Most Wanted status: killing 3 NPCs still triggers it quickly, but you can now kill more peaceful players before triggering it.",
+      "Made technical improvements to the anti-cheat."
+     ]
+    },
     {
      "heading": "December 4, 2026 — Update",
      "paragraphs": [
@@ -1456,6 +1511,8 @@
     }
    ],
    "sourceIds": [
+    "news-update-dec10",
+    "news-hotfix-dec11",
     "news-update-dec4",
     "news-update-dec1",
     "news-anticheat-nov23",
@@ -1466,12 +1523,13 @@
     "hs-contact"
    ],
    "related": [
+    "solo-mode-cops",
     "jail-time-limit",
     "veterans-server-tpm-secure-boot",
     "servers"
    ],
    "published": "2026-12-03",
-   "modified": "2026-12-07"
+   "modified": "2026-12-14"
   },
   {
    "slug": "streamer-mode",
@@ -1864,7 +1922,7 @@
     {
      "heading": "Kefir's official fresh server schedule",
      "paragraphs": [
-      "The schedule comes from Kefir's November 4, 2026 launch-day post, \"First Changes & Server Schedule\". None of the later Kefir posts or help center articles we checked, up to the December 4 update, change it."
+      "The schedule comes from Kefir's November 4, 2026 launch-day post, \"First Changes & Server Schedule\". None of the later Kefir posts or help center articles we checked, up to the December 11 hotfix, change it."
      ],
      "bullets": [
       "Regions: EU and East US. Kefir says it will add more regions when it can.",
@@ -1920,7 +1978,7 @@
      ],
      "bullets": [
       "Cop gear grows with server age: when a fresh server opens, patrol cops only have pistols, and better gear unlocks as the server gets older (November 4 post).",
-      "City matchmaking: since December 1, the city matches players from servers that are even closer in wipe age. Kefir adds that any item can still be found in the city during the first minutes of a match, including rare weapons, vehicles and settlement titles.",
+      "City matchmaking: since December 1, the city matches players from servers closer in wipe age, and the December 11 hotfix adjusted city matchmaking again to further reduce encounters between servers with vastly different wipe ages. Kefir adds that any item can still be found in the city during the first minutes of a match, including rare weapons, vehicles and settlement titles.",
       "Jail time: Kefir's December 4 update \"limited jail time+ accumulation for progression on a single server to 40 years in total\", and the daily limit of 40 years remains. Kefir hasn't explained how this interacts with changing servers; our jail time guide covers what jail time is for.",
       "Seven days is current practice: before launch Kefir said wipe lengths could be adjusted later.",
       "Kefir hasn't published how to see a server's age or next wipe time, or whether each server's seven-day cycle starts the moment it opens.",
@@ -1957,7 +2015,8 @@
     "news-faq-oct2",
     "hs-streamer",
     "hs-contact",
-    "steam-store"
+    "steam-store",
+    "news-hotfix-dec11"
    ],
    "related": [
     "servers",
@@ -1965,7 +2024,7 @@
     "veterans-server-tpm-secure-boot"
    ],
    "published": "2026-12-10",
-   "modified": "2026-12-10"
+   "modified": "2026-12-14"
   },
   {
    "slug": "jail-time-calculator",
@@ -2075,7 +2134,7 @@
     {
      "heading": "Is there offline raid protection in ROB RUN?",
      "paragraphs": [
-      "Not that Kefir has documented. Its pre-launch FAQ on Steam (October 2) asked \"Is there offline raid protection?\" and answered with fortification: your primary defence is investing in base fortification, and you equip security modules on your structures to hold off unwanted visitors. It did not describe any shield, timer or protected window for logged-off players, and neither the help center nor any Steam post through December 4 describes one.",
+      "Not that Kefir has documented. Its pre-launch FAQ on Steam (October 2) asked \"Is there offline raid protection?\" and answered with fortification: your primary defence is investing in base fortification, and you equip security modules on your structures to hold off unwanted visitors. It did not describe any shield, timer or protected window for logged-off players, and neither the help center nor any Steam post through December 11 describes one.",
       "Kefir's other pre-launch posts point the same way. The Global Map post (September 24) says even your own base won't keep you completely secure, because neighbours can always attempt to break in. The Base Management post (October 16) says no base is completely safe. Our advice: plan as if your base can be raided whether you are online or not."
      ],
      "bullets": []
@@ -2084,11 +2143,11 @@
      "heading": "ROB RUN decoders: what they do and what Kefir says about getting one",
      "paragraphs": [
       "According to Kefir's help center, raiders get in with a decoder: you use it on a rival player's Security System to gain temporary access to their building, and the owners can repair the system and lock the raider out. That makes a raid a race. Our reading is that the repair-and-lock-out counter only helps if someone is online to use it; Kefir hasn't said whether clanmates can repair your Security System for you.",
-      "How to get a decoder: the pre-launch FAQ (October 2) says the breach decoders needed to break into someone else's base aren't bought off a shelf, so raiders have to pick their targets wisely, and the Base Management post calls breaching tools rare. Kefir hasn't published where decoders come from, how long the access lasts or a stack number. The one confirmed change came in the launch-day changes post (November 4), which increased the maximum stack size for decoders. For the attacking side in more detail, see our raids guide."
+      "How to get a decoder: the pre-launch FAQ (October 2) says the breach decoders needed to break into someone else's base aren't bought off a shelf, so raiders have to pick their targets wisely, and the Base Management post calls breaching tools rare. Kefir hasn't published where decoders come from, how long the access lasts or a stack number. The one confirmed change came in the launch-day changes post (November 4), which increased the maximum stack size for decoders. For the attacking side in more detail, see our raids guide. See our decoder guide for a focused breakdown of decoders and Security Systems."
      ],
      "bullets": [
       "A fence alone won't keep raiders out. Kefir's November 13 FAQ says fences weren't designed to be the ultimate protection for your territory: a fence is meant to make accessing your property harder, not block it off completely, and getting over it doesn't automatically grant access to what's inside your buildings.",
-      "In the same FAQ, Kefir said it will work on making it tougher to breach someone else's territory on foot or by car. None of the patch notes and update posts since then (November 17 and 20, December 1 and 4) announces that change, and Kefir hasn't linked it to the December 1 red fuse or to the December 4 fix for \"the issue with the Mesh Fence on a land plot\", which it didn't describe."
+      "In the same FAQ, Kefir said it will work on making it tougher to breach someone else's territory on foot or by car. None of the patch notes and update posts since then (November 17 and 20, December 1, 4, 10 and 11) announces that change, and Kefir hasn't linked it to the December 1 red fuse or to the December 4 fix for \"the issue with the Mesh Fence on a land plot\", which it didn't describe."
      ]
     },
     {
@@ -2167,15 +2226,18 @@
     "hs-rent-plot",
     "news-update-dec4",
     "news-patch-nov17",
-    "news-patch-nov20"
+    "news-patch-nov20",
+    "news-update-dec10",
+    "news-hotfix-dec11"
    ],
    "related": [
+    "decoders",
     "base-raids-decoders",
     "money-bank-laundering",
     "settlements-clans"
    ],
    "published": "2026-12-10",
-   "modified": "2026-12-10"
+   "modified": "2026-12-14"
   },
   {
    "slug": "is-rob-run-made-with-ai",
@@ -2272,6 +2334,357 @@
    ],
    "published": "2026-12-10",
    "modified": "2026-12-10"
+  },
+  {
+   "slug": "solo-mode-cops",
+   "category": "Cops & police",
+   "title": "ROB RUN Solo mode vs Mixed mode: how many cops, Notoriety level 5 and Most Wanted changes",
+   "seoTitle": "ROB RUN Solo Mode vs Mixed Mode: How Many Cops & Dec 10–11 Changes",
+   "description": "How ROB RUN's temporary Solo mode works, how many cops spawn in Solo (3) vs Mixed mode (4 after the Dec 11 hotfix), Notoriety level 5 for solos, and the Most Wanted and police balance changes.",
+   "answer": "Since December 10–11, 2026, ROB RUN has two city modes: a temporary Solo mode that parties cannot join (3 cops, Solo bonuses disabled) and Mixed mode (4 cops after the December 11 hotfix, where solo players still enter and now start at Notoriety level 5 right away). Kefir also added 2 seconds to cop gear refill time, reduced cop flashbangs and raised the Most Wanted threshold for killing peaceful players.",
+   "sections": [
+    {
+     "heading": "How many cops are in ROB RUN now?",
+     "paragraphs": [
+      "Kefir published exact cop counts for Looty Bay in its December 10, 2026 experimental update and adjusted them one day later in the December 11 hotfix:"
+     ],
+     "bullets": [
+      "Solo mode (temporary): 3 cops.",
+      "Mixed mode: 4 cops. On December 10 Kefir raised Mixed mode to 5 cops, then on December 11 \"brought back 4 cops in Mixed mode.\"",
+      "Wait for an open slot: Kefir's help center says you enlist at the Looty Bay Police Station when slots are open, and since the November 20 patch the game checks for a vacant cop spot before opening the equipment screen. Our cops guide covers enlisting and police pay."
+     ]
+    },
+    {
+     "heading": "How temporary Solo mode works",
+     "paragraphs": [
+      "In the December 10 update, Kefir introduced a temporary Solo mode in the city with three stated rules:"
+     ],
+     "bullets": [
+      "Players in a party cannot join Solo mode.",
+      "Solo bonuses are disabled inside Solo mode.",
+      "The number of cops is reduced to 3.",
+      "It is an experiment: Kefir says it is monitoring how Solo mode performs and may tweak or disable it later. Check the latest patch notes before assuming it is permanent."
+     ]
+    },
+    {
+     "heading": "Playing solo in Mixed mode: Notoriety level 5",
+     "paragraphs": [
+      "Solo players are not forced into Solo mode — Kefir says solo players can still play in Mixed mode, and buffed the Mixed-mode solo perk on December 10:"
+     ],
+     "bullets": [
+      "Solo players in Mixed mode now start at Notoriety level 5 right away (up from Notoriety level 4 in Kefir's November 13 FAQ).",
+      "Per Kefir's help center, higher Notoriety gives better deals from fences and unlocks more perks, while scaling up the risk during your city run.",
+      "Parties in Looty Bay remain capped at three players (November 13 FAQ), and Mixed mode has 4 cops as of the December 11 hotfix."
+     ]
+    },
+    {
+     "heading": "Police balance and Most Wanted changes (Dec 10–11)",
+     "paragraphs": [
+      "Alongside the mode split, Kefir adjusted police tools, Most Wanted triggers and city matchmaking:"
+     ],
+     "bullets": [
+      "Cop gear refill time increased by 2 seconds (Dec 10).",
+      "Reduced the number of flashbangs cops carry (Dec 10).",
+      "Most Wanted threshold increased (Dec 10): killing three NPCs still gives you Most Wanted quickly, but you can now kill more peaceful players before triggering it.",
+      "City matchmaking (Dec 11 hotfix): adjusted again to reduce encounters between players from servers with vastly different wipe ages.",
+      "Existing cop rules still apply: on a fresh server patrol cops only have pistols until the server ages, and cop respawn time grows with each consecutive death (Nov 4 post)."
+     ]
+    },
+    {
+     "heading": "What Kefir has not published",
+     "paragraphs": [
+      "To avoid guessing, here is what the official announcements do not specify:"
+     ],
+     "bullets": [
+      "Total criminal player count per Solo or Mixed city instance.",
+      "The base cop gear refill duration before the +2 second increase, or the exact flashbang count before and after.",
+      "How many peaceful players trigger Most Wanted under the new threshold (only \"killing three NPCs\" has an official number).",
+      "Whether Solo mode will become permanent or when Kefir will decide."
+     ]
+    },
+    {
+     "heading": "Solo mode or Mixed mode: which should you pick?",
+     "paragraphs": [
+      "Our suggestion, not developer advice, based on Kefir's rules above:"
+     ],
+     "bullets": [
+      "Pick Solo mode if you want fairer fights without running into 3-player parties and only 3 cops on patrol, and you don't mind giving up the Notoriety 5 starting bonus.",
+      "Pick Mixed mode if you want the immediate Notoriety level 5 payout advantage and are comfortable scouting, hiding your getaway car and avoiding head-on fights with squads (the exact tactics Kefir recommended for solo players in its Nov 13 FAQ)."
+     ]
+    }
+   ],
+   "sourceIds": [
+    "news-update-dec10",
+    "news-hotfix-dec11",
+    "hs-notoriety",
+    "hs-cop",
+    "news-faq-nov13",
+    "news-faq-oct2",
+    "news-server-schedule",
+    "news-patch-nov20"
+   ],
+   "related": [
+    "cops-police",
+    "patch-notes",
+    "bribes-surrender",
+    "arrested-lose-money",
+    "beginner-guide"
+   ],
+   "published": "2026-12-14",
+   "modified": "2026-12-14"
+  },
+  {
+   "slug": "decoders",
+   "category": "Bases & raids",
+   "title": "ROB RUN decoders: what they do, how to get one and how they work against fuses",
+   "seoTitle": "ROB RUN Decoder Guide: How to Get & Use Decoders in Raids",
+   "description": "What a decoder does in ROB RUN, what Kefir says about getting breach decoders, how fuses and red fuses counter them, and how decoder raids differ from total base wipes.",
+   "answer": "In ROB RUN, you use a decoder on another player's Security System to gain temporary access to their building — act fast, because the owners can repair the system and lock you out. Kefir says breach decoders \"aren't bought off a shelf\" and calls breaching tools rare, though it hasn't published exact drop locations or drop rates. Fuses (especially the loot-only red fuse) force raiders to spend far more time and resources hacking the Security System.",
+   "sections": [
+    {
+     "heading": "What a decoder does in ROB RUN",
+     "paragraphs": [
+      "Kefir's help center explains base raiding in two sentences: \"Use a decoder on a rival player's Security System to gain temporary access to their building. Act fast: the owners can repair the system and lock you out.\"",
+      "Note on terminology: Kefir's official help center and Steam posts call the target device a \"Security System\" and the item a \"decoder\" or \"breach decoder\" (none of Kefir's published texts use the phrase \"breach console\")."
+     ],
+     "bullets": [
+      "Getting over a fence — even by jumping it in a car — does not grant access to buildings. Kefir's Nov 13 FAQ says fences only slow intruders down; you still have to breach the building.",
+      "A decoder raid is a race: because access is temporary and owners can repair the Security System to lock you out, speed matters once you start hacking."
+     ]
+    },
+    {
+     "heading": "How to get a decoder (and what Kefir hasn't published)",
+     "paragraphs": [
+      "Kefir has confirmed how scarce decoders are, without publishing a loot table:"
+     ],
+     "bullets": [
+      "Not bought off a shelf: Kefir's pre-launch FAQ (Oct 2) states \"the breach decoders required to break into someone else's base aren't bought off a shelf — so raiders have to pick their targets wisely.\"",
+      "Rare breaching tools: Kefir's Base Management post (Oct 16) calls breaching tools rare and notes that keeping a modest base can make you seem like a waste of them.",
+      "Bigger stacks since launch: the Nov 4 launch changes post says Kefir \"increased the maximum stack size for decoders, gold bars, and several other items.\"",
+      "Not documented by Kefir: exact spawn locations, drop rates, whether decoders can be crafted or bartered, the new maximum stack number, or how many seconds temporary access lasts."
+     ]
+    },
+    {
+     "heading": "How fuses, red fuses and defence modules counter decoders",
+     "paragraphs": [
+      "If you are on the defending side — or scouting a target before spending a decoder — three official mechanics work directly against a breach:"
+     ],
+     "bullets": [
+      "Fuses in the Security System: Kefir's help center says installing fuses makes attackers spend \"far more time and resources trying to hack it.\"",
+      "Red fuse (added Dec 1, 2026): a stronger fuse variant that can only be found as loot, with a low drop chance.",
+      "Defence modules: alert your allies to an ongoing attack, and Kefir's Base Management post says allies can hold off raiders better than any defence module.",
+      "No documented offline raid protection: Kefir hasn't documented any offline shield or timer, so fuses and allies are the documented defences when you log off. See our offline raid guide."
+     ]
+    },
+    {
+     "heading": "Decoder raid vs total base wipe (and what you can lose)",
+     "paragraphs": [
+      "Kefir's pre-launch FAQ draws a clear line between breaking in with a decoder and wiping a base off the map:"
+     ],
+     "bullets": [
+      "Ordinary decoder raid: gives temporary access to the rival's building; stolen goods stored at a base are at risk, while laundered cash in the bank stays safe from theft until the next weekly wipe.",
+      "Total base wipe: requires a separate \"extremely rare, loot-only item\" (not a regular decoder). Only a total wipe lets the attacker seize everything on the property, including furniture, structures and vehicles parked inside — which is also the only documented way to steal another player's owned car (see our cars guide).",
+      "Vehicle trunks are separate from base raids: anyone can buy a lockpick on the Black Market to open a trunk anywhere in the city."
+     ]
+    },
+    {
+     "heading": "Practical tips before you spend a decoder (or defend against one)",
+     "paragraphs": [
+      "Our suggestions, not developer advice, based on the official rules above:"
+     ],
+     "bullets": [
+      "Before raiding: remember decoders aren't shelf-bought and fuses multiply the time and resources needed, so avoid burning decoders on a modest base that looks empty. Kefir's store page notes that lavish bases attract more intruders.",
+      "Before logging off: keep fuses (or a red fuse) loaded in your Security System, move cash through your Laundering Desk into the bank, and don't hoard huge piles of unsold stolen goods at home.",
+      "For the full base-building, plot rental and raid overview, see our raids guide and offline raid guide."
+     ]
+    }
+   ],
+   "sourceIds": [
+    "hs-raid",
+    "hs-protect",
+    "news-faq-oct2",
+    "news-base",
+    "news-server-schedule",
+    "news-update-dec1",
+    "news-faq-nov13",
+    "hs-stash",
+    "hs-stolen",
+    "hs-lockpick",
+    "steam-store"
+   ],
+   "related": [
+    "offline-raids",
+    "base-raids-decoders",
+    "vehicles",
+    "money-bank-laundering"
+   ],
+   "published": "2026-12-14",
+   "modified": "2026-12-14"
+  },
+  {
+   "slug": "arrested-lose-money",
+   "category": "Cops & police",
+   "title": "Do you lose all your money when arrested in ROB RUN? Cash, bank, bag and gear",
+   "seoTitle": "Do You Lose Money When Arrested in ROB RUN? Bank vs Cash Rules",
+   "description": "What you actually lose when arrested or killed in ROB RUN: loose cash and bag items are confiscated on surrender, equipped gear stays, and laundered bank money is safe until the weekly wipe.",
+   "answer": "No — you do not lose money that is already laundered and in your bank account. Per Kefir's help center, banked money is safe from theft until the next weekly wipe, while loose cash can be stolen or confiscated. When you surrender to a cop, your bag contents (including loose cash you are carrying) are confiscated, but you keep your equipped gear; if you pay a bribe from your bank and the cop accepts, you keep your bag too.",
+   "sections": [
+    {
+     "heading": "Banked money vs loose cash when caught",
+     "paragraphs": [
+      "Kefir's help center separates money into two clear buckets:"
+     ],
+     "bullets": [
+      "Money in your bank account: \"Banked money is safe from theft until the next wipe.\" You open an account at the Looty Bay Bank as a Civilian, launder cash through the Laundering Desk at your base, and withdraw at any ATM (see our money guide).",
+      "Loose cash (on you or left on a counter): \"Cash can be stolen or confiscated.\" Kefir also warns that when you sell valuables to a fence, you must grab your cash off the counter immediately or it can be stolen or confiscated.",
+      "The only time banked money resets is the weekly Federal Raid (every seven days), which wipes all plots, bases, weapons and cash — including banked funds — and converts them into jail time and authority. See our wipe guide."
+     ]
+    },
+    {
+     "heading": "Surrendering to a cop vs bribing vs dying",
+     "paragraphs": [
+      "How much you lose in a police encounter depends on how it ends:"
+     ],
+     "bullets": [
+      "Surrender (arrested without a bribe): your bag contents are confiscated, but you keep your equipped gear. Kefir's Gameplay Overview repeats that cops only confiscate what's in your bag, leaving equipped gear intact.",
+      "Bribe accepted: if you have money in the bank, you can offer the cop a bribe. If the cop accepts, you keep everything in your bag and the cop gets a solid payout. See our bribe guide.",
+      "Die as a Criminal in Looty Bay: you lose your inventory upon death (unlike surrendering, which saves equipped gear), and Kefir's Nov 13 FAQ notes gear loses durability every time you die and cannot be repaired yet.",
+      "Die anywhere in the desert: death always means losing all your loot.",
+      "Die as a Civilian in Looty Bay: you keep your bag contents and equipped gear.",
+      "Die as a Police Officer: you only lose department-issued gear; personal items stay."
+     ]
+    },
+    {
+     "heading": "Where cash is stored outside the bank",
+     "paragraphs": [
+      "Kefir's help center notes two storage rules that matter before you head back into Looty Bay:"
+     ],
+     "bullets": [
+      "\"You can only store cash at Lenny's.\" Stolen goods go to your base, though other players can raid your base.",
+      "Not documented by Kefir: whether cash sitting in your Laundering Desk or stored at Lenny's can ever be affected by an arrest, or the exact fee charged when a bribe is accepted. The official guarantee applies specifically to laundered money in the bank."
+     ]
+    },
+    {
+     "heading": "How to avoid losing a big score to an arrest",
+     "paragraphs": [
+      "Our suggestions, not developer advice, based on Kefir's rules above:"
+     ],
+     "bullets": [
+      "Open your Looty Bay Bank account as a Civilian early, before you start running high-value heists.",
+      "Launder cash into the bank regularly — it protects your balance until the wipe and is also required if you want the option to bribe a cop.",
+      "Grab fence payouts off the counter immediately after selling.",
+      "If a cop corners you with valuable equipped gear and you can't (or won't) pay a bribe, surrendering saves your equipped gear instead of risking a full criminal death loss and durability hit."
+     ]
+    }
+   ],
+   "sourceIds": [
+    "hs-stolen",
+    "hs-surrender",
+    "hs-bribe",
+    "hs-bank",
+    "hs-death",
+    "hs-sell",
+    "hs-stash",
+    "hs-wipe",
+    "news-gameplay",
+    "news-faq-nov13"
+   ],
+   "related": [
+    "bribes-surrender",
+    "money-bank-laundering",
+    "cops-police",
+    "beginner-guide",
+    "wipe"
+   ],
+   "published": "2026-12-14",
+   "modified": "2026-12-14"
+  },
+  {
+   "slug": "bribes-surrender",
+   "category": "Cops & police",
+   "title": "ROB RUN bribes and surrendering: how bribes work, when to pay and how cops get paid",
+   "seoTitle": "ROB RUN Bribe Guide: How Bribes Work, Surrender & Cop Pay",
+   "description": "How to bribe a cop in ROB RUN (you need banked money), what happens if they accept vs if you surrender, how cops earn money from arrests and bribes, and what Kefir hasn't published.",
+   "answer": "To offer a cop a bribe in ROB RUN, you need laundered money in your bank account. If the cop accepts, you keep everything in your bag and the cop gets a solid payout. If you surrender without a bribe instead, your bag contents are confiscated but you keep your equipped gear. Cops earn money from a cut of confiscated loot, arrests, siren-surrender bonuses and accepted bribes.",
+   "sections": [
+    {
+     "heading": "How bribes work in ROB RUN",
+     "paragraphs": [
+      "Kefir's help center gives one clear prerequisite for bribing a cop: money in the bank."
+     ],
+     "bullets": [
+      "Bank funds required: \"If you have money in the bank, you can offer the cop a bribe. If they accept, you keep everything in your bag, and the cop gets a solid payout.\"",
+      "How to get money into the bank: visit the Looty Bay Bank as a Civilian (unmasked) to open an account, then run loose cash through the Laundering Desk at your base. Laundering takes time, and banked money stays safe from theft until the weekly wipe — see our money guide.",
+      "What Kefir hasn't published: the exact cost or formula for a bribe, whether the amount scales with your bag value or Notoriety, or what happens if a cop declines your offer."
+     ]
+    },
+    {
+     "heading": "Bribe vs surrender vs fighting it out",
+     "paragraphs": [
+      "When a cop catches you as a masked Criminal in Looty Bay, Kefir's help center documents three outcomes:"
+     ],
+     "bullets": [
+      "Pay a bribe (cop accepts): you keep everything in your bag and your equipped gear; the cop gets paid.",
+      "Surrender (no bribe): your bag contents (including loose cash) are confiscated, but you keep your equipped gear.",
+      "Fight and die in Looty Bay: Criminals lose their inventory on death, and gear loses durability every time you die (weapons cannot be repaired yet, per the Nov 13 FAQ). Our arrest and money guide has an interactive outcome checker for every scenario."
+     ]
+    },
+    {
+     "heading": "How cops make money (cop pay explained)",
+     "paragraphs": [
+      "Because cops are real players deciding whether to arrest you or take your bribe, it helps to know how police pay works:"
+     ],
+     "bullets": [
+      "Cut of confiscated loot: cops get standard gear and a patrol car for free and earn a percentage of the confiscated loot's value when they arrest a Criminal or seize a bag (Nov 13 FAQ).",
+      "Siren & surrender bonus: if a cop turns on the siren and demands that a Criminal surrender, they earn extra bonuses on top of the arrest cut (Nov 13 FAQ).",
+      "Bribes: taking a bribe gives the officer a solid payout (Gameplay Overview & help center).",
+      "Backup pay boost: when officers are stretched thin, players receive a call for backup; those who answer get upgraded gear and a temporary pay boost (help center).",
+      "Lower risk, lower reward: Kefir says cops earn less than top criminals by design because cops only lose department-issued gear when they die, not personal items. Police badges earned from salaries and looting were reduced at launch, while cops can buy badges based on their home district (Nov 4 post)."
+     ]
+    },
+    {
+     "heading": "Don't mix up surrendering to cops with \"Surrender to Feds\"",
+     "paragraphs": [
+      "ROB RUN uses \"surrender\" in two different places in Kefir's help center:"
+     ],
+     "bullets": [
+      "Surrendering to a cop in Looty Bay: ends a police encounter while saving your equipped gear (bag confiscated unless bribed).",
+      "\"Surrender to Feds\" on the global map: open the global map, select Prison and click \"Surrender to Feds\" to return to prison and switch servers (for example to join a friend on another server — see our servers guide)."
+     ]
+    },
+    {
+     "heading": "When to bribe vs when to surrender",
+     "paragraphs": [
+      "Our suggestions, not developer advice, based on Kefir's rules above:"
+     ],
+     "bullets": [
+      "Consider a bribe when your bag holds rare loot or a big heist haul that is worth more to you than the banked cash — remember you must have laundered bank money ready before you enter the city.",
+      "Surrender when your bag is light or replaceable, because surrendering protects your equipped gear and avoids a criminal death durability hit.",
+      "Check our Solo mode guide for the December 10–11 cop counts (3 cops in Solo mode, 4 in Mixed mode) and police balance updates before planning a city run."
+     ]
+    }
+   ],
+   "sourceIds": [
+    "hs-bribe",
+    "hs-surrender",
+    "hs-bank",
+    "hs-stolen",
+    "hs-death",
+    "hs-cop",
+    "hs-invite-server",
+    "news-faq-nov13",
+    "news-gameplay",
+    "news-server-schedule"
+   ],
+   "related": [
+    "arrested-lose-money",
+    "cops-police",
+    "solo-mode-cops",
+    "money-bank-laundering",
+    "servers"
+   ],
+   "published": "2026-12-14",
+   "modified": "2026-12-14"
   }
  ]
 }

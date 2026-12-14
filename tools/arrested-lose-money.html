@@ -1,0 +1,87 @@
+<section class="tool" id="arrest-checker" aria-labelledby="arrest-checker-h">
+<h2 id="arrest-checker-h">What do you keep? Official rule checker</h2>
+<form class="tool-form" onsubmit="return false">
+<label>Choose what happened
+<select id="ac-case">
+<option value="surrender">Arrested: surrendered to a cop (no bribe)</option>
+<option value="bribe">Caught by a cop: bribe accepted</option>
+<option value="crim-city">Killed as a Criminal in Looty Bay</option>
+<option value="desert">Killed anywhere in the desert</option>
+<option value="civ-city">Killed as a Civilian in Looty Bay</option>
+<option value="cop-city">Killed as a Police Officer</option>
+<option value="wipe">Weekly Federal Raid (7-day wipe)</option>
+</select>
+</label>
+</form>
+<div class="tool-grid" id="ac-grid" aria-live="polite">
+<div class="tool-cell"><b>Banked money</b><span class="tool-val" id="ac-bank">Kept</span><small id="ac-bank-n">Safe from theft until the next wipe.</small></div>
+<div class="tool-cell"><b>Loose cash &amp; bag</b><span class="tool-val" id="ac-bag">Confiscated</span><small id="ac-bag-n">Cops confiscate your bag contents on surrender.</small></div>
+<div class="tool-cell"><b>Equipped gear</b><span class="tool-val" id="ac-gear">Kept</span><small id="ac-gear-n">Surrendering saves your equipped gear.</small></div>
+</div>
+<p class="tool-out" id="ac-summary">Surrendering costs everything in your bag (including loose cash), saves your equipped gear, and leaves laundered bank money safe until the next wipe.</p>
+<p class="small">Built strictly from Kefir's ROB RUN Help Center ("Why surrender to the cops?", "Why pay a bribe?", "Can my money be stolen?", "What do I lose when I die?" and "What is the Federal Raid (Wipe)?"). Where Kefir has not published an edge case (such as bribe amounts), we do not invent a number.</p>
+</section>
+<script>
+(function () {
+  var root = document.getElementById('arrest-checker');
+  if (!root) return;
+  var sel = root.querySelector('#ac-case');
+  var bank = root.querySelector('#ac-bank'), bankN = root.querySelector('#ac-bank-n');
+  var bag = root.querySelector('#ac-bag'), bagN = root.querySelector('#ac-bag-n');
+  var gear = root.querySelector('#ac-gear'), gearN = root.querySelector('#ac-gear-n');
+  var sum = root.querySelector('#ac-summary');
+  var cases = {
+    surrender: {
+      bank: 'Kept', bankN: 'Banked money is safe from theft until the next wipe.',
+      bag: 'Confiscated', bagN: 'Bag contents are confiscated; loose cash can be stolen or confiscated.',
+      gear: 'Kept', gearN: 'Kefir says surrendering leaves your equipped gear intact.',
+      sum: 'Surrendering costs everything in your bag (including loose cash), saves your equipped gear, and leaves laundered bank money safe until the next wipe.'
+    },
+    bribe: {
+      bank: 'Pays the bribe', bankN: 'Requires money in the bank; remaining banked funds stay safe until the next wipe.',
+      bag: 'Kept', bagN: 'If the cop accepts, you keep everything in your bag and all your loot.',
+      gear: 'Kept', gearN: 'You walk away with your gear; the cop gets a solid payout.',
+      sum: 'Offering a bribe uses money from your bank account. If the cop accepts, you keep everything in your bag and your equipped gear. Kefir has not published bribe amounts.'
+    },
+    'crim-city': {
+      bank: 'Kept', bankN: 'Banked money is safe from theft until the next wipe.',
+      bag: 'Lost', bagN: 'Criminals in Looty Bay lose their inventory on death.',
+      gear: 'At risk / loses durability', gearN: 'Kefir says criminals lose their inventory upon death (surrender saves equipped gear), and gear loses durability each time you die.',
+      sum: 'Dying as a Criminal in Looty Bay loses your inventory, whereas surrendering saves your equipped gear. Your banked money stays safe until the wipe.'
+    },
+    desert: {
+      bank: 'Kept', bankN: 'Banked money is safe from theft until the next wipe.',
+      bag: 'Lost', bagN: 'In the desert, death always means losing all your loot.',
+      gear: 'Lost / loses durability', gearN: 'Kefir says desert death always means losing all your loot, and gear loses durability on death.',
+      sum: 'Anywhere in the desert, death always means losing all your loot. Laundered money already in the bank stays safe until the next wipe.'
+    },
+    'civ-city': {
+      bank: 'Kept', bankN: 'Banked money is safe from theft until the next wipe.',
+      bag: 'Kept', bagN: 'Civilians who die in Looty Bay keep their bag contents.',
+      gear: 'Kept (durability note)', gearN: 'Civilians keep equipped gear in the city; note Kefir states gear loses durability when you die.',
+      sum: 'Civilians (unmasked) who die in Looty Bay keep their bag contents and equipped gear, and banked money stays safe until the next wipe.'
+    },
+    'cop-city': {
+      bank: 'Kept', bankN: 'Banked money is safe from theft until the next wipe.',
+      bag: 'Personal items kept', bagN: 'Police officers keep their personal items and equipment.',
+      gear: 'Dept. gear lost only', gearN: 'Officers only lose department-issued gear on death; respawn delay grows on consecutive deaths.',
+      sum: 'Police officers only lose department-issued gear when they die; personal items, personal equipment and banked money stay intact.'
+    },
+    wipe: {
+      bank: 'Wiped -> Jail time', bankN: 'Every 7 days, all cash — including banked money — is wiped and converted into jail time and authority.',
+      bag: 'Wiped -> Jail time', bagN: 'Plots, bases, weapons and cash all reset at the Federal Raid.',
+      gear: 'Wiped -> Jail time', gearN: 'Weapons reset; cosmetics, name, tutorial progress, settings and accumulated jail time carry over.',
+      sum: 'The weekly Federal Raid is the one time banked money resets: all plots, bases, weapons and cash convert into accumulated jail time and authority.'
+    }
+  };
+  function render() {
+    var c = cases[sel.value] || cases.surrender;
+    bank.textContent = c.bank; bankN.textContent = c.bankN;
+    bag.textContent = c.bag; bagN.textContent = c.bagN;
+    gear.textContent = c.gear; gearN.textContent = c.gearN;
+    sum.textContent = c.sum;
+  }
+  sel.addEventListener('change', render);
+  render();
+})();
+</script>
