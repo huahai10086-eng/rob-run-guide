@@ -329,6 +329,26 @@
       "id": "news-hotfix-dec11",
       "title": "Hotfix (Dec 11, 2026)",
       "url": "https://store.steampowered.com/news/app/4262460/view/1851729137119017"
+    },
+    {
+      "id": "news-playtest-nov1",
+      "title": "Playtest News (Nov 1, 2026)",
+      "url": "https://store.steampowered.com/news/app/4262460/view/1847920302245290"
+    },
+    {
+      "id": "hs-crosshair-x",
+      "title": "Can I use Crosshair X? — ROB RUN Help Center",
+      "url": "https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1408-can-i-use-crosshair-x/"
+    },
+    {
+      "id": "hs-ban-appeal",
+      "title": "My account was banned. How can I appeal? — ROB RUN Help Center",
+      "url": "https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1409-my-account-was-banned-how-can-i-appeal/"
+    },
+    {
+      "id": "hs-report-cheater",
+      "title": "How can I report a cheater or rule violation? — ROB RUN Help Center",
+      "url": "https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1410-how-can-i-report-a-cheater-or-rule-violation/"
     }
   ],
   "guides": [
@@ -610,7 +630,8 @@
           "bullets": [
             "Cash can only be stored at Lenny's.",
             "Stolen goods can be stored at your base, but other players can raid it.",
-            "When you sell at a fence, grab your cash off the counter immediately — otherwise it can be stolen or confiscated."
+            "When you sell at a fence, grab your cash off the counter immediately — otherwise it can be stolen or confiscated.",
+            "See our free kit and stash guide for the full comparison of Lenny's, the bank, your base and vehicle trunks."
           ]
         },
         {
@@ -629,7 +650,7 @@
             "Collect and sell loot (dumpster cash was increased at launch).",
             "Haul and flip cargo; dismantling and selling shipments became more profitable at launch, with lower drop rates and longer dismantling.",
             "Produce goods at your base (farms, labs, contraband — profits were massively increased at launch).",
-            "Join the police: cops earn a cut of confiscated loot and seized bags, plus bonuses if they use the siren and demand surrender.",
+            "Join the police: cops earn a cut of confiscated loot and seized bags, plus bonuses if they use the siren and demand surrender. See our cop money guide for every police payout source.",
             "Own a settlement or control territory: settlement owners take a cut of what tenants spend and launder (collected in person); clans controlling a district take a cut of settlement-owner taxes."
           ]
         },
@@ -659,10 +680,12 @@
         "arrested-lose-money",
         "base-raids-decoders",
         "jail-time",
-        "wipe"
+        "wipe",
+        "free-kit-stash",
+        "cop-money"
       ],
       "published": "2026-11-29",
-      "modified": "2026-12-14"
+      "modified": "2026-12-17"
     },
     {
       "slug": "base-raids-decoders",
@@ -891,7 +914,7 @@
         {
           "heading": "How cops get paid",
           "paragraphs": [
-            "Cops get their equipment for free and earn a percentage of the confiscated loot's value when they arrest a criminal or seize a bag. Turning on the siren and demanding surrender earns extra bonuses. A cop who accepts a bribe gets a payout too."
+            "Cops get their equipment for free and earn a percentage of the confiscated loot's value when they arrest a criminal or seize a bag. Turning on the siren and demanding surrender earns extra bonuses. A cop who accepts a bribe gets a payout too. For the full breakdown of police paychecks, backup pay boosts, bribes and badge changes, see our cop money guide."
           ],
           "bullets": [
             "Cops only lose department-issued gear when they die; their personal items stay.",
@@ -936,6 +959,7 @@
         "hs-notoriety"
       ],
       "related": [
+        "cop-money",
         "solo-mode-cops",
         "bribes-surrender",
         "arrested-lose-money",
@@ -943,7 +967,7 @@
         "money-bank-laundering"
       ],
       "published": "2026-11-30",
-      "modified": "2026-12-14"
+      "modified": "2026-12-17"
     },
     {
       "slug": "vehicles",
@@ -1154,7 +1178,7 @@
         {
           "heading": "Where to find weapons",
           "paragraphs": [
-            "Weapons spawn as city loot and can be bought on the Black Market, either from Lenny or through the laptop at your base. At launch the developer cut the price of the basic pistol and added more starter weapon spawns around the city."
+            "Weapons spawn as city loot and can be bought on the Black Market, either from Lenny or through the laptop at your base. At launch the developer cut the price of the basic pistol and added more starter weapon spawns around the city. For why Kefir dropped the playtest free-pistol plan and where to store cash and loot, see our free kit and stash guide."
           ],
           "bullets": [
             "Weapons can't be repaired yet. Gear loses durability every time you die; Kefir says a repair mechanic is planned."
@@ -1215,6 +1239,7 @@
         "hs-notoriety"
       ],
       "related": [
+        "free-kit-stash",
         "solo-mode-cops",
         "arrested-lose-money",
         "cops-police",
@@ -1222,7 +1247,7 @@
         "wipe"
       ],
       "published": "2026-11-30",
-      "modified": "2026-12-14"
+      "modified": "2026-12-17"
     },
     {
       "slug": "platforms-pay-to-win",
@@ -1631,7 +1656,8 @@
         {
           "heading": "How to report a cheater",
           "paragraphs": [
-            "Use the Report button on the death screen. Since the December 1 update, reports that sometimes failed to send should go through. For bugs, Kefir asks you to contact support, describe what you were doing and attach a screenshot or video."
+            "Use the Report button on the death screen. Since the December 1 update, reports that sometimes failed to send should go through. For bugs, Kefir asks you to contact support, describe what you were doing and attach a screenshot or video.",
+            "Per Kefir's Help Center cheater-report guide (FAQ 1410), support reports should include the suspect's exact ID, the date and time of the incident, the server, a detailed description of what happened, and a video or screenshot (or link to the recording)."
           ],
           "bullets": []
         },
@@ -1646,7 +1672,8 @@
             "Real-money trading: selling items, in-game currency or accounts, or paid in-game services.",
             "Stream sniping.",
             "Smurfing, or using extra accounts to get around a ban.",
-            "Harassment, spam and doxxing, or abusing support with false reports or abusive language."
+            "Harassment, spam and doxxing, or abusing support with false reports or abusive language.",
+            "Third-party client modifications (including visual ones like altering textures, replacing the in-game crosshair in the client, or changing camera settings) and overlays granting unfair advantages. Kefir's Help Center notes Crosshair X itself carries no extra penalty — see our Crosshair X and overlay guide."
           ]
         },
         {
@@ -1660,7 +1687,8 @@
         {
           "heading": "Appealing a ban",
           "paragraphs": [
-            "Send an appeal to Kefir support (robrun.support@kefircyprus.com) and include your UID. Kefir may review the decision but says it doesn't have to explain the reasons or how detection works."
+            "Send an appeal to Kefir support (robrun.support@kefircyprus.com) and include your UID. Kefir may review the decision but says it doesn't have to explain the reasons or how detection works.",
+            "Kefir's dedicated Help Center appeal article (FAQ 1409) advises reading the ROB RUN Ban Policy first before submitting the Help Center form, and notes that submitting an appeal does not guarantee the ban will be lifted."
           ],
           "bullets": []
         },
@@ -1682,15 +1710,19 @@
         "news-patch-nov17",
         "news-patch-nov20",
         "hs-contact",
-        "hs-uid"
+        "hs-uid",
+        "hs-crosshair-x",
+        "hs-ban-appeal",
+        "hs-report-cheater"
       ],
       "related": [
+        "crosshair-x-overlays",
         "veterans-server-tpm-secure-boot",
         "error-codes",
         "wipe"
       ],
       "published": "2026-12-03",
-      "modified": "2026-12-03"
+      "modified": "2026-12-17"
     },
     {
       "slug": "secure-boot-errors",
@@ -2632,7 +2664,7 @@
         {
           "heading": "How cops make money (cop pay explained)",
           "paragraphs": [
-            "Because cops are real players deciding whether to arrest you or take your bribe, it helps to know how police pay works:"
+            "Because cops are real players deciding whether to arrest you or take your bribe, it helps to know how police pay works: See our cop money guide for the full officer income breakdown."
           ],
           "bullets": [
             "Cut of confiscated loot: cops get standard gear and a patrol car for free and earn a percentage of the confiscated loot's value when they arrest a Criminal or seize a bag (Nov 13 FAQ).",
@@ -2677,6 +2709,7 @@
         "news-server-schedule"
       ],
       "related": [
+        "cop-money",
         "arrested-lose-money",
         "cops-police",
         "solo-mode-cops",
@@ -2684,7 +2717,240 @@
         "servers"
       ],
       "published": "2026-12-14",
-      "modified": "2026-12-14"
+      "modified": "2026-12-17"
+    },
+    {
+      "slug": "free-kit-stash",
+      "category": "Getting started",
+      "title": "Is there a free kit in ROB RUN? Starter gear, free car and where to stash loot",
+      "seoTitle": "ROB RUN Free Kit & Stash Guide: Starter Gear, Lenny's & Base Storage",
+      "description": "Whether ROB RUN gives a free starter kit after launch, why Kefir dropped the free respawn pistol, what you do get for free (rental car and cop gear), and where you can stash cash and loot.",
+      "answer": "No — ROB RUN does not give criminals a free starter weapon kit after every death. Kefir originally planned a free pistol on join and respawn during the playtest, then reversed that decision at launch on November 4, 2026, instead lowering the basic pistol's price and adding more starter weapon spawns around the city. You can still get a free rental car at any Parking Terminal and free standard gear when playing as a Cop, while cash can only be stored at Lenny's (or laundered into the bank) and stolen goods go to your base.",
+      "sections": [
+        {
+          "heading": "What official sources say: why there is no free starter pistol kit",
+          "paragraphs": [
+            "If you have seen players ask about a free kit or free starter pistol in ROB RUN, the confusion traces back to a documented change between the playtest and Early Access launch:"
+          ],
+          "bullets": [
+            "What Kefir originally announced (Nov 1, 2026 Playtest News): \"A pistol from the start: you'll get one when you join a server and every time you respawn, instead of starting empty-handed.\"",
+            "Why Kefir dropped it at launch (Nov 4, 2026 First Changes): \"We initially considered giving players a pistol after every death, but we feel that working your way up from nothing is an important part of ROB RUN and leads to some great gameplay stories. Instead, we've made weapons easier to find, while limiting cops' starting gear to give everyone a fairer shot early on.\"",
+            "What replaced it at launch: Kefir \"reduced the price of the basic pistol and added more starter weapon spawn points around the city.\"",
+            "Where weapons come from now: per Kefir's help center, \"Weapons spawn as city loot and can also be bought on the Black Market — either directly from Lenny or through the laptop at your base.\"",
+            "What Kefir hasn't published: none of Kefir's Help Center articles or Steam announcements use the phrase \"free kit\" or document a redeemable starter gear bundle for criminals."
+          ]
+        },
+        {
+          "heading": "What you actually get for free (and inside a starter base)",
+          "paragraphs": [
+            "While criminals start without a free gun kit, Kefir's official guides document three free or built-in essentials:"
+          ],
+          "bullets": [
+            "Free rental car: \"If you don't have an active vehicle, you can rent a car for free at the nearest Parking Terminal.\"",
+            "Free cop loadout on duty: enlisting at the Looty Bay Police Station issues \"standard gear and a patrol vehicle\" for free (on a fresh server, patrol cops only have pistols until the server ages), and officers who answer a call for backup receive upgraded gear and a temporary pay boost. Police officers only lose department-issued gear on death — see our cop money guide.",
+            "Starter base main building (Oct 16 Base Management): \"The main building features a minimal set of features. Inside, there will be a laptop, a first-aid kit, and a few cabinets — the player will have to set up all the other furniture and workbenches on their own.\" (Kefir has not published a separate Help Center guide explaining healing mechanics or how the first-aid kit works.)"
+          ]
+        },
+        {
+          "heading": "Where to stash cash, stolen loot and car keys",
+          "paragraphs": [
+            "Kefir's help center splits storage across three places, with different theft and raid rules for each:"
+          ],
+          "bullets": [
+            "Lenny's Motel (cash only): FAQ 1348 states directly, \"You can only store cash at Lenny's. Use your base to store stolen goods, but keep in mind that other players can raid you.\" (An earlier Sep 10 pre-launch preview mentioned limited loot storage in the neutral Bar before owning a house; the live Help Center limits Lenny's storage to cash.)",
+            "Looty Bay Bank (safest for cash): visit Looty Bay Bank as a Civilian to open an account and launder cash through the Laundering Desk at your base. \"Banked money is safe from theft until the next wipe,\" whereas loose cash can be stolen or confiscated — see our money guide.",
+            "Your base (stolen goods, furniture and car keys): store cargo, stolen goods and valuables in cabinets, safes and racks deployed from your inventory, and keep keys for owned vehicles in your key locker. Bases can be raided with decoders (see our raids guide and offline raid guide).",
+            "Vehicle trunks are not a safe stash: any player can buy a lockpick on the Black Market and crack into other players' vehicle trunks — including cop cars — anywhere in the city (see our cars guide).",
+            "Weekly Federal Raid (7-day wipe): every seven days, all plots, bases, weapons and cash — including stashed loot and banked funds — wipe and convert into jail time and authority (see our wipe guide)."
+          ]
+        },
+        {
+          "heading": "Our suggestions for starting from zero and protecting your stash",
+          "paragraphs": [
+            "Our suggestions, not developer advice, based on Kefir's official rules above:"
+          ],
+          "bullets": [
+            "When you start empty-handed, grab a free rental car from a Parking Terminal and stay unmasked as a Civilian while scouting Looty Bay Bank and starter weapon spawns — Civilians who die in the city keep their bag contents and equipped gear (see our beginner guide).",
+            "If you want zero personal gear risk while building early cash, enlist as a Cop when a slot opens so you use free department-issued gear instead of personal weapons.",
+            "Don't leave valuables in vehicle trunks, keep laundered cash moving into your bank account, and install fuses in your base Security System before stashing high-value stolen goods at home."
+          ]
+        }
+      ],
+      "sourceIds": [
+        "news-playtest-nov1",
+        "news-server-schedule",
+        "hs-weapons",
+        "hs-car",
+        "hs-cop",
+        "hs-death",
+        "hs-stash",
+        "hs-bank",
+        "hs-stolen",
+        "hs-own-car",
+        "hs-lockpick",
+        "hs-wipe",
+        "news-base",
+        "news-first-look",
+        "news-faq-nov13",
+        "news-faq-oct2"
+      ],
+      "related": [
+        "beginner-guide",
+        "money-bank-laundering",
+        "cop-money",
+        "base-raids-decoders",
+        "wipe"
+      ],
+      "published": "2026-12-17",
+      "modified": "2026-12-17"
+    },
+    {
+      "slug": "cop-money",
+      "category": "Cops & police",
+      "title": "How do cops make money in ROB RUN? Paychecks, arrest cuts, bribes and badges",
+      "seoTitle": "ROB RUN Cop Money Guide: How Police Earn Paychecks, Bonuses & Bribes",
+      "description": "Every official way cops earn money in ROB RUN: confiscated loot cuts, arrest and siren-surrender bonuses, backup pay boosts, bribes, why cops earn less than criminals, and how police badges work.",
+      "answer": "Cops in ROB RUN earn money from a percentage of confiscated loot when arresting a Criminal or seizing a bag, extra bonuses for turning on the siren and demanding surrender, accepted bribes from criminals' bank accounts, and temporary pay boosts when answering backup calls. Kefir designed police pay to be lower than top criminal earnings because cops receive standard gear and a patrol car for free and do not risk personal equipment on shift.",
+      "sections": [
+        {
+          "heading": "What official sources say: every way cops earn money",
+          "paragraphs": [
+            "Kefir's help center lists joining the police alongside heists, cargo and base production as a core way to make money, and breaks police income into four official sources:"
+          ],
+          "bullets": [
+            "Percentage of confiscated loot: per the Nov 13 FAQ, \"Cops get their equipment for free and earn a percentage of the confiscated loot's value when they arrest a Criminal or seize their bag. You can make a hefty sum by taking down a wealthy robber.\" The Gameplay Overview repeats that officers' \"paycheck comes directly out of confiscated items.\"",
+            "Siren and surrender bonus: the Nov 13 FAQ states that \"if you turn on your siren and demand that the Criminal surrender, you'll get extra bonuses on top of that.\"",
+            "Accepted bribes: per FAQ 1353, \"If you have money in the bank, you can offer the cop a bribe. If they accept, you keep everything in your bag, and the cop gets a solid payout.\" See our bribe guide for how bribes compare to surrendering.",
+            "Backup call pay boost: per FAQ 1351, \"When officers are stretched thin, players receive a call for backup. Those who answer get upgraded gear and a temporary pay boost.\"",
+            "What Kefir hasn't published: exact cut percentages, fixed salary figures, siren-bonus amounts, backup pay-boost multipliers, or bribe payout formulas."
+          ]
+        },
+        {
+          "heading": "Why cops earn less than criminals (and what you risk on duty)",
+          "paragraphs": [
+            "Kefir answered \"Why Do Cops Earn Less Than Criminals?\" directly in its November 13, 2026 FAQ:"
+          ],
+          "bullets": [
+            "Lower risk by design: \"Here, everything comes down to a high-risk, high-reward principle... Ultimately, we believe people play as cops not just for the money, but because it's a lower-risk role gameplay-wise.\"",
+            "Zero personal gear loss: \"Police Officers only lose department-issued gear, while their personal items and equipment remain untouched\" (FAQ 1344), and cops receive standard gear and a patrol vehicle for free at the Looty Bay Police Station.",
+            "Fresh-server and respawn limits: when a fresh server opens, patrol cops only have access to pistols until the server gets older, and cop respawn time increases with each consecutive death (Nov 4 launch update).",
+            "December 10–11 balance changes: temporary Solo mode has 3 cops, Mixed mode has 4 cops (reverted from 5 on Dec 11), cop gear refill time increased by 2 seconds, and cops carry fewer flashbangs — see our Solo mode guide."
+          ]
+        },
+        {
+          "heading": "Police badges: buying vs earning from salaries",
+          "paragraphs": [
+            "Badges control your police gear tier rather than paying out direct cash:"
+          ],
+          "bullets": [
+            "Unlocking top-tier police gear: FAQ 1351 says \"Leveling up your badge unlocks better equipment,\" and the Gameplay Overview notes cops can trade in Police Badges for top-tier equipment.",
+            "Launch economy change (Nov 4): \"Cops can now buy police badges. The selection depends on the district they live in. At the same time, we've significantly reduced the number of badges earned through looting and cop salaries.\"",
+            "Vacancy check before gearing up (Nov 20): the game now checks for vacant cop spots before the equipment selection window can be opened — see our cops guide."
+          ]
+        },
+        {
+          "heading": "Our suggestions for making more money as a cop",
+          "paragraphs": [
+            "Our suggestions, not developer advice, based on Kefir's official rules above:"
+          ],
+          "bullets": [
+            "Use your siren and demand surrender whenever a Criminal is cornered: Kefir explicitly confirms this adds extra bonuses on top of the arrest cut, and avoids a firefight that could stack your consecutive-death respawn delay.",
+            "Watch for calls for backup when police slots are stretched thin — answering gives both upgraded gear and a temporary pay boost.",
+            "Treat cop duty as a zero-gear-risk way to build early funds after a wipe or when starting empty-handed, then launder your earnings into the Looty Bay Bank before the weekly wipe (see our money guide and free kit and stash guide)."
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hs-cop",
+        "hs-bribe",
+        "hs-surrender",
+        "hs-make-money",
+        "hs-death",
+        "news-faq-nov13",
+        "news-gameplay",
+        "news-server-schedule",
+        "news-patch-nov20",
+        "news-update-dec10",
+        "news-hotfix-dec11"
+      ],
+      "related": [
+        "cops-police",
+        "bribes-surrender",
+        "arrested-lose-money",
+        "solo-mode-cops",
+        "money-bank-laundering"
+      ],
+      "published": "2026-12-17",
+      "modified": "2026-12-17"
+    },
+    {
+      "slug": "crosshair-x-overlays",
+      "category": "Account & anti-cheat",
+      "title": "Can you use Crosshair X in ROB RUN? Overlays, visual mods and ban rules",
+      "seoTitle": "Can You Use Crosshair X in ROB RUN? Official Overlay & Mod Ban Policy",
+      "description": "Kefir's official Help Center answer on Crosshair X in ROB RUN, why client visual mods and unfair-advantage overlays still lead to bans, and how to report cheaters or appeal a ban.",
+      "answer": "Yes — per Kefir's Help Center (\"Can I use Crosshair X?\"), ROB RUN imposes no additional penalties for using Crosshair X, and to Kefir's knowledge Easy Anti-Cheat does not issue bans for it. However, any third-party modification to the ROB RUN game client (including visual changes like replacing the in-game crosshair or textures directly in the client) and any overlay that grants unfair advantages can still result in an account ban.",
+      "sections": [
+        {
+          "heading": "What official sources say about Crosshair X",
+          "paragraphs": [
+            "Kefir added a dedicated Help Center article (FAQ 1408, \"Can I use Crosshair X?\") addressing the app directly:"
+          ],
+          "bullets": [
+            "Official stance on Crosshair X: \"ROB RUN imposes no additional penalties for using Crosshair X. To our knowledge, EAC also does not issue bans for it.\"",
+            "Note the exact phrasing: Kefir writes \"To our knowledge, EAC also does not issue bans for it\" — it is a statement of current policy and knowledge, not a blanket guarantee for every third-party overlay app."
+          ]
+        },
+        {
+          "heading": "Visual mods and overlays that can get you banned",
+          "paragraphs": [
+            "In the same Help Center article, Kefir draws a strict line between Crosshair X and client modifications or unfair overlays:"
+          ],
+          "bullets": [
+            "Client modifications are strictly prohibited: \"any third-party modifications to the ROB RUN game client — including visual ones — are strictly prohibited. This includes removing or altering textures, replacing the in-game cursor or crosshair directly in the client, changing camera settings via third-party tools, and similar alterations.\"",
+            "\"Harmless\" or accidental edits still risk a ban: \"Even if you consider a modification harmless or are unaware that a program interferes with the game client, using it may result in an account ban.\"",
+            "Unfair-advantage overlays: \"Additionally, overlays that grant unfair advantages not intended by ROB RUN's game mechanics can also lead to a ban, even if they do not directly modify the game client.\"",
+            "Ban lengths and anti-cheat rules: Easy Anti-Cheat issues permanent bans for cheats, while Kefir's Ban Policy covers 24-hour to 5-year bans for unauthorized tools, scripts, macros, bug exploits and rule violations — see our anti-cheat guide."
+          ]
+        },
+        {
+          "heading": "How to appeal a ban or report a rule violation (Help Center forms)",
+          "paragraphs": [
+            "Kefir also added separate Help Center articles for appeals (FAQ 1409) and reports (FAQ 1410):"
+          ],
+          "bullets": [
+            "Appealing a ban (FAQ 1409): read the ROB RUN Ban Policy first to confirm your actions did not break the rules, then submit an appeal via the Help Center appeal form. Kefir notes that \"submitting an appeal does not guarantee that the ban will be lifted.\"",
+            "Reporting a cheater or rule violation (FAQ 1410): submit a report to support with the suspect's exact ID, the date and time of the incident, the server, a detailed description of what happened, and a video or screenshot (or link to the recording)."
+          ]
+        },
+        {
+          "heading": "Our suggestions before running any overlay",
+          "paragraphs": [
+            "Our suggestions, not developer advice, based on Kefir's official rules above:"
+          ],
+          "bullets": [
+            "If you use Crosshair X, keep it as a standard screen crosshair only — never use file-replacement crosshair packs, texture removers, or third-party camera tools that touch the game client.",
+            "If you stream, stick to ROB RUN's built-in Streamer Mode integration for OBS Studio and Streamlabs Desktop — see our streamer mode guide.",
+            "If an overlay triggers an Easy Anti-Cheat launch error (such as E-0501 or E-0502), close the conflicting overlay and check our error code guide — an EAC block error is not the same as a ban."
+          ]
+        }
+      ],
+      "sourceIds": [
+        "hs-crosshair-x",
+        "hs-ban-policy",
+        "hs-eac",
+        "hs-community-rules",
+        "hs-ban-appeal",
+        "hs-report-cheater"
+      ],
+      "related": [
+        "anti-cheat-bans",
+        "streamer-mode",
+        "error-codes",
+        "veterans-server-tpm-secure-boot"
+      ],
+      "published": "2026-12-17",
+      "modified": "2026-12-17"
     }
   ]
 }
