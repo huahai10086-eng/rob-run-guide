@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://huahai10086-eng.github.io/rob-run-guide/sitemap.xml
